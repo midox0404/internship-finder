@@ -19,12 +19,12 @@ const CV_SPECS = [
     trackId: 'all',
     roleTitle: 'Stage PFE (Janvier 2027) — Business Performance, Data BI, Marketing & Stratégie',
     summary: "Étudiant en Master 2 MBA Marketing & Business Administration (FSJES Fès), alliant maîtrise analytique avancée (ETL Power Query sur +1M de lignes, modélisation Power Pivot/DAX, Power BI) et exécution marketing, pricing et retail terrain (Mercedes-Benz Maroc, Marjane Group, Universal Industrial Steel). Disponible dès janvier 2027 pour un stage PFE de 6 mois orienté performance mesurable et aide à la décision.",
-    highlightsFr: 'ETL +1M lignes (5 concessions)  •  -25% délai reporting  •  4 modèles pricing SAV  •  22% taux réponse CRM (+500 VIP)  •  8 KPIs retail (3 hypermarchés)',
+    highlightsFr: ['ETL +1M lignes (5 sites)', '-25% délai reporting', '4 modèles pricing SAV', '22% CRM (+500 VIP)', '8 KPIs (3 hypermarchés)'],
     skills: [
-      ['Data & Business Intelligence', 'Power Query (ETL +1M lignes), Power Pivot (DAX), Power BI, Excel avancé (TCD, XLOOKUP, INDEX/EQUIV), Modélisation relationnelle, Automatisation KPI & Dashboards'],
-      ['Performance, Pricing & Conseil', 'Analyse CA / Marge brute / Coûts / Panier moyen, Modélisation tarifaire & Packs de service, Élasticité prix, Contrôle de gestion commercial, Benchmark & PMO'],
-      ['Marketing, CRM & Retail', 'Marketing opérationnel 360°, Briefs créatifs & PLV (12 projets), CRM WhatsApp Business (1Confirmed), Merchandising GMS, Planogrammes, Gestion des ruptures & démarque'],
-      ['Outils & Langues', 'Microsoft 365, Power BI, 1Confirmed, Google Workspace, Canva  |  Arabe (Natif), Français (Courant C1), Anglais (Professionnel B2/C1)']
+      ['Data & Business Intelligence', 'Power Query (ETL +1M lignes), Power Pivot (DAX), Power BI, Excel avancé (TCD, XLOOKUP, INDEX/EQUIV), Modélisation de données, KPI & Dashboards'],
+      ['Performance, Pricing & Conseil', 'Analyse CA / Marge brute / Coûts / Panier moyen, Modélisation tarifaire SAV, Élasticité prix, Contrôle de gestion commercial, Benchmark & PMO'],
+      ['Marketing, CRM & Retail', 'Marketing opérationnel 360°, Briefs créatifs & PLV (12 projets), CRM WhatsApp Business (1Confirmed), Merchandising GMS, Planogrammes, Ruptures & Démarque'],
+      ['Outils & Environnement', 'Microsoft Excel, Power Query, Power Pivot, Power BI, 1Confirmed CRM, Google Workspace, Canva']
     ],
     mbBullets: [
       'Consolidé et nettoyé sous Excel & Power Query une base multi-sources de +1 million de lignes (2024–2026) couvrant 5 concessions, éliminant les doublons et fiabilisant les données.',
@@ -49,12 +49,12 @@ const CV_SPECS = [
     trackId: 'all',
     roleTitle: 'Graduation Internship / PFE (Jan 2027) — Business Analytics, Marketing & Strategy',
     summary: "Final-year MBA student in Marketing & Business Administration (FSJES Fès) combining large-scale commercial analytics (Power Query ETL on 1M+ rows, Power Pivot/DAX, Power BI) with hands-on pricing, CRM, and retail operations (Mercedes-Benz Morocco, Marjane Group, Universal Industrial Steel). Available January 2027 for a 6-month high-impact internship.",
-    highlightsEn: '1M+ Rows ETL (5 Dealerships)  •  -25% Reporting Time  •  4 Pricing Models  •  22% CRM Response (500+ VIPs)  •  8 Store KPIs (3 Hypermarkets)',
+    highlightsEn: ['1M+ Rows ETL (5 Sites)', '-25% Reporting Time', '4 Pricing Tiers', '22% CRM (500+ VIPs)', '8 Store KPIs (3 Stores)'],
     skills: [
-      ['Data & Business Intelligence', 'Power Query (ETL 1M+ rows), Power Pivot (DAX), Power BI, Advanced Excel (Pivot Tables, XLOOKUP), Relational Data Modeling, Automated KPI Dashboards'],
+      ['Data & Business Intelligence', 'Power Query (ETL 1M+ rows), Power Pivot (DAX), Power BI, Advanced Excel (Pivot Tables, XLOOKUP), Data Modeling, Automated KPI Dashboards'],
       ['Commercial, Pricing & Advisory', 'Revenue / Gross Margin / Cost / Basket Analysis, Aftersales Pricing Models, Price Elasticity, Commercial Controlling, Competitive Benchmarking & PMO'],
-      ['Marketing, CRM & Retail', '360° Operational Marketing, Creative & POS Briefs (12 projects), WhatsApp Business CRM (1Confirmed), FMCG Merchandising, Planograms, Stockout & Shrinkage Control'],
-      ['Tools & Languages', 'Microsoft 365, Power BI, 1Confirmed, Google Workspace, Canva  |  Arabic (Native), French (Fluent C1), English (Professional B2/C1)']
+      ['Marketing, CRM & Retail', '360° Operational Marketing, Creative & POS Briefs (12 projects), WhatsApp Business CRM (1Confirmed), FMCG Merchandising, Planograms, Stockout Control'],
+      ['Tools & Platforms', 'Microsoft Excel, Power Query, Power Pivot, Power BI, 1Confirmed CRM, Google Workspace, Canva']
     ],
     mbBullets: [
       'Consolidated and cleaned a multi-source commercial dataset of 1M+ transaction rows (2024–2026) across 5 dealerships in Excel & Power Query, eliminating reporting discrepancies.',
@@ -81,12 +81,12 @@ const CV_SPECS = [
     trackId: 'track-marketing-brand',
     roleTitle: 'Stage PFE (Janvier 2027) — Marketing Opérationnel, Brand Activation & CRM',
     summary: "Étudiant en Master 2 MBA Marketing & Business Administration (FSJES Fès), orienté exécution marketing 360°, activation de marque et CRM direct. Expérience prouvée chez Mercedes-Benz Maroc (12 briefs créatifs, 6 campagnes CRM WhatsApp VIP à 22% de réponse, +1M de lignes analysées) et Marjane Group (merchandising POS sur 3 hypermarchés pilotes).",
-    highlightsFr: '12 Briefs créatifs & PLV  •  6 Campagnes CRM (22% réponse)  •  +500 Clients VIP  •  3 Hypermarchés POS  •  ROI & Data (+1M lignes)',
+    highlightsFr: ['12 Briefs créatifs & PLV', '6 Campagnes CRM (22%)', '+500 Clients VIP', '3 Hypermarchés POS', 'Data ROI (+1M lignes)'],
     skills: [
       ['Marketing & Brand Activation', 'Marketing opérationnel 360°, Gestion de marque & chartes graphiques, Briefs créatifs & agences, PLV / POS, Lancement d\'offres & Go-to-Market'],
       ['CRM, Direct & Rétention', 'CRM WhatsApp Business (1Confirmed), Segmentation client VIP, Marketing relationnel & Lifecycle, Lead nurturing, Mesure du taux de conversion & ROI'],
       ['Marketing Analytics & Trade', 'Suivi KPI campagnes, Power Query (+1M lignes), Power Pivot, Excel avancé (TCD), Analyse panier moyen, Merchandising GMS & Planogrammes'],
-      ['Outils & Langues', '1Confirmed CRM, Power BI, Canva, Meta/Social Media, Google Workspace  |  Arabe (Natif), Français (Courant C1), Anglais (Professionnel B2/C1)']
+      ['Outils & Environnement', '1Confirmed CRM, Power BI, Canva, Meta / Social Media, Microsoft Excel, Google Workspace']
     ],
     mbBullets: [
       'Piloté 12 briefs créatifs de bout en bout et coordonné les agences et prestataires PLV dans le strict respect des chartes de marque Mercedes-Benz et BYD.',
@@ -110,12 +110,12 @@ const CV_SPECS = [
     trackId: 'track-marketing-brand',
     roleTitle: 'Graduation Internship / PFE (Jan 2027) — Brand Marketing, Activation & CRM',
     summary: "Final-year MBA student in Marketing & Business Administration (FSJES Fès) focused on operational brand marketing, POS activation, and direct CRM. Proven impact at Mercedes-Benz Morocco (12 creative briefs, 22% VIP WhatsApp CRM response rate, 1M+ transaction rows analyzed) and Marjane Group (POS execution across 3 pilot hypermarkets).",
-    highlightsEn: '12 Creative & POS Briefs  •  6 CRM Campaigns (22% Response)  •  500+ VIP Accounts  •  3 Pilot Hypermarkets  •  1M+ Rows ROI Analytics',
+    highlightsEn: ['12 Creative & POS Briefs', '6 CRM Campaigns (22%)', '500+ VIP Accounts', '3 Pilot Hypermarkets', '1M+ Rows ROI Analytics'],
     skills: [
       ['Brand & Operational Marketing', '360° Brand Activation, Creative & Agency Briefs, Brand Guidelines Compliance, POS / PLV Execution, Offer Positioning & Go-to-Market'],
       ['CRM, Lifecycle & Retention', 'WhatsApp Business CRM (1Confirmed), VIP Customer Segmentation, Direct Push Messaging, Conversion & ROI Tracking, Lead Nurturing'],
       ['Marketing & Trade Analytics', 'Campaign KPI Tracking, Power Query (1M+ rows), Power Pivot, Advanced Excel, Basket Size Analysis, In-Store Merchandising & Planograms'],
-      ['Tools & Languages', '1Confirmed CRM, Power BI, Canva, Microsoft 365, Google Workspace  |  Arabic (Native), French (Fluent C1), English (Professional B2/C1)']
+      ['Tools & Platforms', '1Confirmed CRM, Power BI, Canva, Microsoft 365, Google Workspace']
     ],
     mbBullets: [
       'Managed 12 end-to-end creative agency briefs and coordinated POS/merchandising vendors under strict Mercedes-Benz and BYD brand guidelines.',
@@ -141,12 +141,12 @@ const CV_SPECS = [
     trackId: 'track-bi-performance',
     roleTitle: 'Stage PFE (Janvier 2027) — Business Analyst, Data BI & Pricing Commercial',
     summary: "Étudiant en Master 2 MBA Marketing & Business Administration (FSJES Fès), spécialisé en Business Intelligence commerciale, automatisation de KPIs et modélisation pricing. Expérience prouvée chez Mercedes-Benz Maroc (pipeline ETL Power Query sur +1M de lignes, modèles DAX, -25% de délai de reporting) et Marjane Group.",
-    highlightsFr: 'ETL +1M lignes (Power Query)  •  Modèles DAX (Power Pivot)  •  -25% délai reporting  •  4 Modèles Pricing SAV  •  3 Leviers de marge',
+    highlightsFr: ['ETL +1M lignes (Power Query)', 'Modèles DAX', '-25% délai reporting', '4 Modèles Pricing SAV', '3 Leviers de marge'],
     skills: [
       ['ETL & Business Intelligence', 'Power Query (M / ETL +1M lignes), Power Pivot (DAX), Power BI, Excel avancé (TCD, XLOOKUP, INDEX/EQUIV), Modélisation en étoile & Nettoyage'],
       ['Performance & Pricing', 'Analyse CA / Marge brute / Coûts / Panier moyen, Modélisation tarifaire & Packs de service, Élasticité prix, Contrôle de gestion commercial'],
       ['Reporting & Décisionnel', 'Dashboards multi-succursales (5 sites), Automatisation de KPIs, Suivi d\'écarts budgétaires et inventaires, Restitution direction générale'],
-      ['Outils & Langues', 'Microsoft Excel, Power BI, Power Query, Google Sheets, 1Confirmed  |  Arabe (Natif), Français (Courant C1), Anglais (Professionnel B2/C1)']
+      ['Outils & Environnement', 'Microsoft Excel, Power BI, Power Query, Power Pivot, Google Sheets, 1Confirmed CRM']
     ],
     mbBullets: [
       'Automatisé le pipeline ETL sous Power Query pour consolider et nettoyer +1 million de lignes de transactions multi-sources (2024–2026) sur 5 concessions.',
@@ -170,12 +170,12 @@ const CV_SPECS = [
     trackId: 'track-bi-performance',
     roleTitle: 'Graduation Internship / PFE (Jan 2027) — Business Analyst, BI & Commercial Pricing',
     summary: "Final-year MBA student in Marketing & Business Administration (FSJES Fès) specializing in commercial Business Intelligence, KPI automation, and pricing modeling. Proven impact at Mercedes-Benz Morocco (1M+ row Power Query ETL, DAX modeling, -25% reporting turnaround) and Marjane Group.",
-    highlightsEn: '1M+ Rows ETL (Power Query)  •  DAX Data Models  •  -25% Reporting Turnaround  •  4 Pricing Tiers  •  3 Margin Levers Identified',
+    highlightsEn: ['1M+ Rows ETL (Power Query)', 'DAX Data Models', '-25% Reporting Time', '4 Pricing Tiers', '3 Margin Levers'],
     skills: [
       ['ETL & BI Modeling', 'Power Query (ETL 1M+ rows), Power Pivot (DAX), Power BI, Advanced Excel (Pivot Tables, XLOOKUP), Multi-Source Data Cleaning & Modeling'],
       ['Commercial & Pricing', 'Revenue / Gross Margin / Cost / Basket Analysis, Aftersales Pricing Models, Price Elasticity, Commercial Controlling & Variance Analysis'],
       ['KPI & Decision Support', 'Multi-Branch Dashboards (5 sites), Automated Reporting Pipelines, Inventory Variance Tracking, Executive Decision Support'],
-      ['Tools & Languages', 'Microsoft Excel, Power BI, Power Query, Google Workspace, 1Confirmed  |  Arabic (Native), French (Fluent C1), English (Professional B2/C1)']
+      ['Tools & Platforms', 'Microsoft Excel, Power BI, Power Query, Power Pivot, Google Workspace, 1Confirmed']
     ],
     mbBullets: [
       'Automated multi-source ETL pipelines in Power Query to clean and consolidate 1M+ transaction rows (2024–2026) across 5 dealerships.',
@@ -201,12 +201,12 @@ const CV_SPECS = [
     trackId: 'track-retail-consulting',
     roleTitle: 'Stage PFE (Janvier 2027) — Consultant Junior, Stratégie, Organisation & PMO',
     summary: "Étudiant en Master 2 MBA Marketing & Business Administration (FSJES Fès), doté d'une forte capacité de structuration analytique, d'optimisation de processus et de pilotage de la performance. Expérience en environnement multi-sites chez Mercedes-Benz Maroc (-25% délai reporting, +1M de lignes) et Marjane Group (-15% temps opérationnel).",
-    highlightsFr: 'Référentiel +1M lignes (5 sites)  •  -25% délai reporting  •  -15% temps process retail  •  3 Recommandations marge  •  12 Projets coordonnés',
+    highlightsFr: ['Référentiel +1M lignes', '-25% délai reporting', '-15% temps process', '3 Recommandations marge', '12 Projets coordonnés'],
     skills: [
       ['Stratégie & Conseil', 'Cadrage de problématiques business, Benchmark concurrentiel, Business Models, Identification de leviers de rentabilité, Synthèse & Aide à la décision'],
       ['PMO & Transformation', 'Optimisation de flux opérationnels, Standardisation de reportings multi-entités, Coordination transverse (agences, terrain, direction générale)'],
       ['Data & Modélisation', 'Power Query (ETL +1M lignes), Power Pivot (DAX), Power BI, Excel avancé (TCD), Tableaux de bord exécutifs et suivi KPIs'],
-      ['Outils & Langues', 'Microsoft 365, Power BI, Google Workspace, Canva  |  Arabe (Natif), Français (Courant C1), Anglais (Professionnel B2/C1)']
+      ['Outils & Environnement', 'Microsoft 365, Power BI, Power Query, Google Workspace, Canva']
     ],
     mbBullets: [
       'Structuré la consolidation de +1 million de lignes de données commerciales hétérogènes (5 concessions) sous Power Query pour créer un référentiel décisionnel unique.',
@@ -230,12 +230,12 @@ const CV_SPECS = [
     trackId: 'track-retail-consulting',
     roleTitle: 'Graduation Internship / PFE (Jan 2027) — Junior Strategy, Operations & PMO Consultant',
     summary: "Final-year MBA student in Marketing & Business Administration (FSJES Fès) combining structured problem-solving, process optimization, and executive data modeling. Proven multi-site impact at Mercedes-Benz Morocco (-25% reporting turnaround on 1M+ rows) and Marjane Group (-15% operational reporting time).",
-    highlightsEn: '1M+ Rows Unified Repository  •  -25% Reporting Time  •  -15% Retail Process Time  •  3 Margin Recommendations  •  12 Projects Coordinated',
+    highlightsEn: ['1M+ Rows Repository', '-25% Reporting Time', '-15% Process Time', '3 Margin Levers', '12 Projects Coordinated'],
     skills: [
       ['Strategy & Advisory', 'Business Problem Framing, Competitive Benchmarking, Business Model Design, Profitability Levers, Executive Synthesis & Decision Support'],
       ['PMO & Transformation', 'Process Optimization, Multi-Entity Reporting Standardization, Cross-Functional Coordination (Agencies, Field Teams, Leadership)'],
       ['Data & Analytics', 'Power Query (ETL 1M+ rows), Power Pivot (DAX), Power BI, Advanced Excel, Executive KPI Dashboards'],
-      ['Tools & Languages', 'Microsoft 365, Power BI, Google Workspace, Canva  |  Arabic (Native), French (Fluent C1), English (Professional B2/C1)']
+      ['Tools & Platforms', 'Microsoft 365, Power BI, Power Query, Google Workspace, Canva']
     ],
     mbBullets: [
       'Architected a unified commercial data repository across 5 dealerships by consolidating 1M+ fragmented transaction rows in Power Query.',
@@ -261,12 +261,12 @@ const CV_SPECS = [
     trackId: 'track-pricing-rgm',
     roleTitle: 'Stage PFE (Janvier 2027) — Retail Operations, Trade Marketing & Category Management',
     summary: "Étudiant en Master 2 MBA Marketing & Business Administration (FSJES Fès), combinant immersion terrain en grande distribution (Marjane Group — 3 hypermarchés pilotes, 8 KPIs magasin) et expertise analytique commerciale/pricing (Mercedes-Benz Maroc — +1M de lignes sous Power Query). Opérationnel dès janvier 2027.",
-    highlightsFr: '3 Hypermarchés pilotes  •  8 KPIs magasin  •  +15% productivité reporting  •  +1M lignes analysées  •  4 Offres pricing & 12 briefs PLV',
+    highlightsFr: ['3 Hypermarchés pilotes', '8 KPIs magasin', '+15% productivité', '+1M lignes analysées', '4 Offres & 12 briefs PLV'],
     skills: [
       ['Retail & Opérations GMS', 'Gestion de rayon & Planogrammes, Suivi ruptures & démarque, Rotation des stocks, Exécution point de vente (POS), Performance réseau'],
       ['Trade & Category Management', 'Animation commerciale & PLV, Analyse du panier moyen, Promotions distributeurs, Pricing & Assortiment, Benchmark concurrence'],
       ['Data & Reporting Commercial', 'Power Query (ETL +1M lignes), Power Pivot (DAX), Excel avancé (TCD), Tableaux de bord multi-magasins (-25% délai reporting)'],
-      ['Outils & Langues', 'Microsoft Excel, Power BI, 1Confirmed CRM, Canva  |  Arabe (Natif), Français (Courant C1), Anglais (Professionnel B2/C1)']
+      ['Outils & Environnement', 'Microsoft Excel, Power BI, Power Query, 1Confirmed CRM, Canva']
     ],
     marjaneBullets: [
       'Piloté le suivi hebdomadaire de 8 KPIs magasin (taux de rupture, démarque, rotation des stocks, planogrammes) sur 3 hypermarchés pilotes Marjane.',
@@ -289,12 +289,12 @@ const CV_SPECS = [
     trackId: 'track-pricing-rgm',
     roleTitle: 'Graduation Internship / PFE (Jan 2027) — Retail Operations, Trade & Category Management',
     summary: "Final-year MBA student in Marketing & Business Administration (FSJES Fès) combining hands-on modern retail execution (Marjane Group — 3 pilot hypermarkets, 8 store KPIs) with commercial analytics and pricing (Mercedes-Benz Morocco — 1M+ rows in Power Query). Ready for January 2027.",
-    highlightsEn: '3 Pilot Hypermarkets  •  8 Store KPIs  •  +15% Reporting Efficiency  •  1M+ Rows Analyzed  •  4 Pricing Tiers & 12 POS Briefs',
+    highlightsEn: ['3 Pilot Hypermarkets', '8 Store KPIs', '+15% Efficiency', '1M+ Rows Analyzed', '4 Tiers & 12 POS Briefs'],
     skills: [
       ['Retail Operations', 'Shelf & Planogram Execution, Out-of-Stock & Shrinkage Control, Stock Turn, In-Store POS Operations, Multi-Site Network Performance'],
       ['Trade & Category Management', 'Trade Promotions & POSM, Basket Size Analysis, Assortment & Pricing Strategy, Competitive Benchmarking, Gross Margin Optimization'],
       ['Data & Commercial Analytics', 'Power Query (ETL 1M+ rows), Power Pivot (DAX), Advanced Excel (Pivot Tables), Store-Level KPI Dashboards (-25% reporting time)'],
-      ['Tools & Languages', 'Microsoft Excel, Power BI, 1Confirmed CRM, Canva  |  Arabic (Native), French (Fluent C1), English (Professional B2/C1)']
+      ['Tools & Platforms', 'Microsoft Excel, Power BI, Power Query, 1Confirmed CRM, Canva']
     ],
     marjaneBullets: [
       'Monitored 8 weekly store KPIs (out-of-stock rates, shrinkage, stock rotation, planogram compliance) across 3 pilot Marjane hypermarkets.',
@@ -380,7 +380,7 @@ function buildHtml(spec, profile, photoDataUri) {
     padding: 8.5mm 12mm 8mm 12mm;
     display: flex;
     flex-direction: column;
-    gap: 5.5px;
+    justify-content: space-between;
   }
   .header {
     display: flex;
@@ -388,7 +388,7 @@ function buildHtml(spec, profile, photoDataUri) {
     align-items: center;
     gap: 12px;
     border-bottom: 2px solid #1E3A8A;
-    padding-bottom: 6px;
+    padding-bottom: 5.5px;
   }
   .header-text { flex: 1; }
   .name {
@@ -399,71 +399,78 @@ function buildHtml(spec, profile, photoDataUri) {
     line-height: 1.08;
   }
   .role-line {
-    font-size: 9.5pt;
+    font-size: 9.4pt;
     font-weight: 700;
     color: #1E3A8A;
     margin-top: 2.5px;
   }
   .contact-line {
-    font-size: 8.1pt;
+    font-size: 8.2pt;
     color: #374151;
     margin-top: 3.5px;
+    white-space: nowrap;
   }
-  .contact-line a { color: #1E3A8A; text-decoration: none; }
+  .contact-line a { color: #1E3A8A; text-decoration: none; font-weight: 600; }
   .photo {
-    width: 22.5mm;
-    height: 22.5mm;
+    width: 22mm;
+    height: 22mm;
     border-radius: 5px;
     object-fit: cover;
     border: 1.5px solid #CBD5E1;
     flex-shrink: 0;
   }
   .highlights-strip {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+  }
+  .hl-pill {
     background: #EFF6FF;
     border: 1px solid #BFDBFE;
     border-radius: 4px;
-    padding: 4px 8px;
-    font-size: 8.2pt;
+    padding: 3.5px 4px;
+    font-size: 7.7pt;
     font-weight: 700;
     color: #1E3A8A;
     text-align: center;
+    white-space: nowrap;
   }
-  .section { margin-top: 1px; }
+  .section { margin-top: 0; }
   .sec-title {
-    font-size: 9.1pt;
+    font-size: 9pt;
     font-weight: 700;
     color: #1E3A8A;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    border-bottom: 1px solid #CBD5E1;
+    border-bottom: 1.2px solid #CBD5E1;
     padding-bottom: 1.5px;
     margin-bottom: 3.5px;
   }
   .summary-text {
-    font-size: 8.85pt;
+    font-size: 8.8pt;
     color: #1F2937;
-    text-align: justify;
+    text-align: left;
   }
   .skills-list { list-style: none; }
   .skills-list li {
     margin-bottom: 2px;
-    font-size: 8.7pt;
+    font-size: 8.65pt;
   }
   .skills-list li:last-child { margin-bottom: 0; }
   .skills-list strong { color: #0F172A; }
-  .exp-item { margin-bottom: 5px; }
+  .exp-item { margin-bottom: 5.5px; }
   .exp-item:last-child { margin-bottom: 0; }
   .exp-head {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 8px;
-    font-size: 9pt;
+    font-size: 8.95pt;
     color: #0F172A;
     margin-bottom: 1.5px;
   }
   .exp-date {
-    font-size: 8.3pt;
+    font-size: 8.2pt;
     font-weight: 700;
     color: #1E3A8A;
     white-space: nowrap;
@@ -473,27 +480,34 @@ function buildHtml(spec, profile, photoDataUri) {
     margin-top: 1px;
   }
   .exp-item li {
-    margin-bottom: 1.8px;
-    font-size: 8.7pt;
+    margin-bottom: 1.5px;
+    font-size: 8.6pt;
     color: #1F2937;
   }
   .edu-item {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    font-size: 8.75pt;
-    margin-bottom: 2px;
+    font-size: 8.65pt;
+    margin-bottom: 1.5px;
   }
   .edu-item:last-child { margin-bottom: 0; }
   .edu-sub {
-    font-size: 8.2pt;
+    font-size: 8.1pt;
     color: #4B5563;
-    margin-bottom: 2.5px;
+    margin-bottom: 2px;
+  }
+  .lang-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8.65pt;
+    color: #1F2937;
   }
   .proj-list { padding-left: 14px; }
   .proj-list li {
-    font-size: 8.65pt;
-    margin-bottom: 1.8px;
+    font-size: 8.55pt;
+    margin-bottom: 1.5px;
     color: #1F2937;
   }
   .proj-list li:last-child { margin-bottom: 0; }
@@ -506,13 +520,15 @@ function buildHtml(spec, profile, photoDataUri) {
         <div class="name">HAMIDOULLAH LATRACHE</div>
         <div class="role-line">${escapeHtml(spec.roleTitle)}</div>
         <div class="contact-line">
-          Casablanca / Fès, ${isEn ? 'Morocco' : 'Maroc'} &nbsp;|&nbsp; ${escapeHtml(id.phone || '+212 656 075 251')} &nbsp;|&nbsp; ${escapeHtml(id.email || 'hamidoullahlat@gmail.com')} &nbsp;|&nbsp; <a href="${escapeHtml(id.linkedin || 'https://www.linkedin.com/in/hamidoullah-latrache-066496307')}">linkedin.com/in/hamidoullah-latrache-066496307</a>
+          Casablanca / Fès, ${isEn ? 'Morocco' : 'Maroc'} &nbsp;|&nbsp; ${escapeHtml(id.phone || '+212 656 075 251')} &nbsp;|&nbsp; ${escapeHtml(id.email || 'hamidoullahlat@gmail.com')} &nbsp;|&nbsp; <a href="${escapeHtml(id.linkedin || 'https://www.linkedin.com/in/hamidoullah-latrache-066496307')}">LinkedIn : Hamidoullah Latrache</a>
         </div>
       </div>
       <img class="photo" src="${photoDataUri}" alt="Hamidoullah LATRACHE" />
     </header>
 
-    <div class="highlights-strip">${escapeHtml(highlights)}</div>
+    <div class="highlights-strip">
+      ${highlights.map((h) => `<div class="hl-pill">${escapeHtml(h)}</div>`).join('')}
+    </div>
 
     <section class="section">
       <h2 class="sec-title">${isEn ? 'PROFESSIONAL SUMMARY' : 'PROFIL PROFESSIONNEL'}</h2>
@@ -545,6 +561,15 @@ function buildHtml(spec, profile, photoDataUri) {
       <div class="edu-item">
         <span><strong>${isEn ? 'DEUG in Economics & Management' : 'DEUG en Économie & Gestion'}</strong> — FEGBM, Béni Mellal</span>
         <span class="exp-date">2021 – 2023</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="sec-title">${isEn ? 'LANGUAGES' : 'LANGUES'}</h2>
+      <div class="lang-row">
+        <span><strong>${isEn ? 'Arabic :' : 'Arabe :'}</strong> ${isEn ? 'Native' : 'Langue maternelle'}</span>
+        <span><strong>${isEn ? 'French :' : 'Français :'}</strong> ${isEn ? 'Fluent (C1)' : 'Courant (C1)'}</span>
+        <span><strong>${isEn ? 'English :' : 'Anglais :'}</strong> ${isEn ? 'Professional (B2/C1)' : 'Professionnel (B2/C1)'}</span>
       </div>
     </section>
 
