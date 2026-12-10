@@ -103,7 +103,7 @@
       "period": "Juil. 2026 – Sep. 2026",
       "location": "Maroc",
       "highlights": [
-        "Consolidation et nettoyage ETL multi-sources sous Excel & Power Query (+25 000 lignes de transactions sur 5 concessions).",
+        "Consolidation et nettoyage ETL multi-sources sous Excel & Power Query (+1 million de lignes de transactions sur 5 concessions).",
         "Modélisation Power Pivot (DAX) et dashboards KPI (CA, marge brute, panier moyen, coûts), réduisant de 25% le délai de reporting.",
         "Modélisation tarifaire de 4 formules de contrats de service et packs d'entretien après-vente (3 leviers de rentabilité identifiés).",
         "Déploiement et mesure de 6 campagnes CRM WhatsApp Business (1Confirmed) sur +500 clients VIP (22% de taux de réponse) et coordination de 12 briefs créatifs."

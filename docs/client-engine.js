@@ -193,14 +193,14 @@ export function generateApplicationKit(opportunity, profile, tracks, templates, 
 
   const interviewAngles = lang === 'en'
     ? [
-        `Walk through your Power Query / Power Pivot pipeline at Mercedes-Benz Morocco (25,000+ rows across 5 dealerships, -25% reporting time) and connect it to ${vars.company}.`,
+        `Walk through your Power Query / Power Pivot pipeline at Mercedes-Benz Morocco (1M+ rows across 5 dealerships, -25% reporting time) and connect it to ${vars.company}.`,
         `Prepare a concise STAR story from Marjane Group showing how tracking 8 store KPIs drove concrete action.`,
         match.missingKeywords?.length
           ? `Proactively address ${match.missingKeywords.slice(0, 3).join(', ')} by highlighting fast ramp-up from strong ETL/DAX modeling.`
           : `Prepare 2 sharp questions on ${vars.company}'s 2027 priorities and first 60-day PFE deliverables.`
       ]
     : [
-        `Présentez en méthode STAR votre consolidation Power Query / Power Pivot chez Mercedes-Benz Maroc (+25 000 lignes, 5 concessions, -25% de délai) en lien avec ${vars.company}.`,
+        `Présentez en méthode STAR votre consolidation Power Query / Power Pivot chez Mercedes-Benz Maroc (+1 million de lignes, 5 concessions, -25% de délai) en lien avec ${vars.company}.`,
         `Préparez un exemple terrain Marjane Group montrant l'impact du suivi des 8 KPIs magasin (ruptures, démarque, planogrammes).`,
         match.missingKeywords?.length
           ? `Anticipez les questions sur ${match.missingKeywords.slice(0, 3).join(', ')} en valorisant votre logique ETL / DAX déjà éprouvée.`

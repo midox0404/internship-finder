@@ -29,8 +29,8 @@ export function generateApplicationKit(opportunity, profile, tracks, templates, 
     topKeywords,
     cvName,
     trackProof: lang === 'en'
-      ? (track.proofPointsEn || 'At Mercedes-Benz Morocco, I built Power Query & Power Pivot dashboards consolidating 25,000+ sales rows across 5 dealerships, reducing reporting time by 25%.')
-      : (track.proofPointsFr || 'Chez Mercedes-Benz Maroc, j\'ai consolidé sous Power Query +25 000 lignes de ventes sur 5 concessions et bâti des dashboards Power Pivot réduisant de 25% les délais de reporting.')
+      ? (track.proofPointsEn || 'At Mercedes-Benz Morocco, I built Power Query & Power Pivot dashboards consolidating 1M+ sales rows across 5 dealerships, reducing reporting time by 25%.')
+      : (track.proofPointsFr || 'Chez Mercedes-Benz Maroc, j\'ai consolidé sous Power Query +1 million de lignes de ventes sur 5 concessions et bâti des dashboards Power Pivot réduisant de 25% les délais de reporting.')
   };
 
   const clTpl = templates?.coverLetter?.[lang] || {
@@ -44,14 +44,14 @@ export function generateApplicationKit(opportunity, profile, tracks, templates, 
 
   const interviewAngles = lang === 'en'
     ? [
-        `Be ready to walk through your Power Query / Power Pivot pipeline at Mercedes-Benz Morocco (25,000+ rows across 5 dealerships, -25% reporting time) and tie it to ${vars.company}'s commercial reporting.`,
+        `Be ready to walk through your Power Query / Power Pivot pipeline at Mercedes-Benz Morocco (1M+ rows across 5 dealerships, -25% reporting time) and tie it to ${vars.company}'s commercial reporting.`,
         `Prepare a 90-second STAR story from Marjane Group showing how tracking 8 store KPIs led to concrete operational decisions.`,
         match.missingKeywords?.length
           ? `Address potential gaps proactively (${match.missingKeywords.slice(0, 3).join(', ')}): emphasize fast ramp-up from strong Power Query/DAX data modeling fundamentals.`
           : `Ask 2 sharp questions about ${vars.company}'s 2027 commercial KPIs and how a 6-month PFE intern can deliver measurable value in the first 60 days.`
       ]
     : [
-        `Préparez une explication concrète (méthode STAR) de votre consolidation Power Query / Power Pivot chez Mercedes-Benz Maroc (+25 000 lignes, 5 concessions, -25% de délai) en la reliant aux enjeux de ${vars.company}.`,
+        `Préparez une explication concrète (méthode STAR) de votre consolidation Power Query / Power Pivot chez Mercedes-Benz Maroc (+1 million de lignes, 5 concessions, -25% de délai) en la reliant aux enjeux de ${vars.company}.`,
         `Préparez un cas terrain Marjane Group montrant comment le suivi des 8 KPIs magasin (ruptures, démarque, planogrammes) a guidé des actions opérationnelles.`,
         match.missingKeywords?.length
           ? `Anticipez les questions sur les outils mentionnés dans l'offre (${match.missingKeywords.slice(0, 3).join(', ')}) en montrant votre maîtrise déjà prouvée de la logique ETL / DAX / modélisation.`

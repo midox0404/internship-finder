@@ -104,7 +104,7 @@
         "period": "Juil. 2026 – Sep. 2026",
         "location": "Maroc",
         "highlights": [
-          "Consolidation et nettoyage ETL multi-sources sous Excel & Power Query (+25 000 lignes de transactions sur 5 concessions).",
+          "Consolidation et nettoyage ETL multi-sources sous Excel & Power Query (+1 million de lignes de transactions sur 5 concessions).",
           "Modélisation Power Pivot (DAX) et dashboards KPI (CA, marge brute, panier moyen, coûts), réduisant de 25% le délai de reporting.",
           "Modélisation tarifaire de 4 formules de contrats de service et packs d'entretien après-vente (3 leviers de rentabilité identifiés).",
           "Déploiement et mesure de 6 campagnes CRM WhatsApp Business (1Confirmed) sur +500 clients VIP (22% de taux de réponse) et coordination de 12 briefs créatifs."
@@ -150,7 +150,7 @@
       "name": "Business Analysis & Commercial Performance",
       "shortName": "Business & Data",
       "priority": 1,
-      "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "recommendedRoles": [
         "Business Analyst",
         "Analyste Performance Commerciale",
@@ -181,8 +181,8 @@
         "analytics",
         "tableau de bord"
       ],
-      "proofPointsFr": "Chez Mercedes-Benz Maroc (Auto-Nejma / BYD), j'ai consolidé sous Power Query +25 000 lignes de ventes multi-sources sur 5 concessions et bâti des dashboards Power Pivot (CA, marge brute, panier moyen) réduisant de 25% le délai de production des reportings.",
-      "proofPointsEn": "At Mercedes-Benz Morocco (Auto-Nejma / BYD), I consolidated 25,000+ multi-source transaction rows across 5 dealerships in Power Query and built Power Pivot KPI dashboards tracking revenue, gross margin, and basket size, cutting reporting turnaround time by 25%."
+      "proofPointsFr": "Chez Mercedes-Benz Maroc (Auto-Nejma / BYD), j'ai consolidé sous Power Query +1 million de lignes de ventes multi-sources sur 5 concessions et bâti des dashboards Power Pivot (CA, marge brute, panier moyen) réduisant de 25% le délai de production des reportings.",
+      "proofPointsEn": "At Mercedes-Benz Morocco (Auto-Nejma / BYD), I consolidated 1M+ multi-source transaction rows across 5 dealerships in Power Query and built Power Pivot KPI dashboards tracking revenue, gross margin, and basket size, cutting reporting turnaround time by 25%."
     },
     {
       "id": "track-pricing-rgm",
@@ -190,7 +190,7 @@
       "name": "Pricing, RGM & Category Management",
       "shortName": "Pricing & Category",
       "priority": 2,
-      "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "cvFile": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "recommendedRoles": [
         "Pricing Analyst",
         "Revenue Growth Management (RGM)",
@@ -225,7 +225,7 @@
       "name": "Marketing Opérationnel & Brand Activation",
       "shortName": "Marketing & Brand",
       "priority": 3,
-      "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "recommendedRoles": [
         "Assistant Chef de Produit",
         "Chargé de Marketing Opérationnel",
@@ -259,7 +259,7 @@
       "name": "CRM, Customer Lifecycle & Retention",
       "shortName": "CRM & Lifecycle",
       "priority": 4,
-      "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "recommendedRoles": [
         "Junior CRM Specialist",
         "Customer Lifecycle & Retention Intern",
@@ -293,7 +293,7 @@
       "name": "Retail Operations, Consulting & Strategy",
       "shortName": "Retail & Strategy",
       "priority": 5,
-      "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "recommendedRoles": [
         "Retail Performance Intern",
         "Junior Strategy / Management Consultant",
@@ -477,70 +477,64 @@
   },
   "cvs": [
     {
-      "name": "CV_Trade_Marketing_Category_Management_FMCG_Latrache_Hamidoullah.pdf",
+      "name": "CV_04_EN_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 310373,
-      "updatedAt": "2026-12-10T10:58:10.262Z"
+      "sizeBytes": 178350,
+      "updatedAt": "2026-12-10T13:40:12.015Z"
     },
     {
-      "name": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "name": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 308902,
-      "updatedAt": "2026-12-10T10:58:10.258Z"
+      "sizeBytes": 178581,
+      "updatedAt": "2026-12-10T13:40:11.095Z"
     },
     {
-      "name": "CV_Marketing_Digital_Brand_Latrache_Hamidoullah.pdf",
+      "name": "CV_03_EN_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 310985,
-      "updatedAt": "2026-12-10T10:58:10.254Z"
+      "sizeBytes": 178472,
+      "updatedAt": "2026-12-10T13:40:10.115Z"
     },
     {
-      "name": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "name": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 309910,
-      "updatedAt": "2026-12-10T10:58:10.254Z"
+      "sizeBytes": 178503,
+      "updatedAt": "2026-12-10T13:40:09.115Z"
     },
     {
-      "name": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "name": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 304028,
-      "updatedAt": "2026-12-10T10:58:10.250Z"
+      "sizeBytes": 178701,
+      "updatedAt": "2026-12-10T13:40:08.187Z"
     },
     {
-      "name": "CV_EN_Business_Analyst_Data_Strategy_Consulting_Latrache_Hamidoullah.pdf",
+      "name": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 303958,
-      "updatedAt": "2026-12-10T10:58:10.246Z"
+      "sizeBytes": 178532,
+      "updatedAt": "2026-12-10T13:40:07.323Z"
     },
     {
-      "name": "CV_Consulting_Strategy_PMO_Transformation_Latrache_Hamidoullah.pdf",
+      "name": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 308185,
-      "updatedAt": "2026-12-10T10:58:10.242Z"
+      "sizeBytes": 178393,
+      "updatedAt": "2026-12-10T13:40:06.403Z"
     },
     {
-      "name": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "name": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 308894,
-      "updatedAt": "2026-12-10T10:58:10.242Z"
+      "sizeBytes": 179164,
+      "updatedAt": "2026-12-10T13:40:05.563Z"
     },
     {
-      "name": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "name": "CV_00_EN_Master_Plug_All_In_One_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 308837,
-      "updatedAt": "2026-12-10T10:58:10.238Z"
+      "sizeBytes": 178791,
+      "updatedAt": "2026-12-10T13:40:04.735Z"
     },
     {
-      "name": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "name": "CV_00_FR_Master_Plug_Complet_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 309100,
-      "updatedAt": "2026-12-10T10:58:10.234Z"
-    },
-    {
-      "name": "CV_Automotive_Product_Aftersales_Mobility_Latrache_Hamidoullah.pdf",
-      "ext": "PDF",
-      "sizeBytes": 309624,
-      "updatedAt": "2026-12-10T10:58:10.230Z"
+      "sizeBytes": 179130,
+      "updatedAt": "2026-12-10T13:40:03.855Z"
     }
   ],
   "applications": [
@@ -561,7 +555,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 82,
         "grade": "Strong Fit",
@@ -571,7 +565,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 34,
@@ -609,7 +603,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-pricing-rgm",
-      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 92,
         "grade": "Strong Fit",
@@ -619,7 +613,7 @@
           "code": "T2",
           "name": "Pricing, RGM & Category Management",
           "shortName": "Pricing & Category",
-          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 40,
@@ -660,7 +654,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-pricing-rgm",
-      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 88,
         "grade": "Strong Fit",
@@ -670,7 +664,7 @@
           "code": "T2",
           "name": "Pricing, RGM & Category Management",
           "shortName": "Pricing & Category",
-          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 40,
@@ -709,7 +703,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-retail-consulting",
-      "cvUsed": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 83,
         "grade": "Strong Fit",
@@ -719,7 +713,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 39,
@@ -757,7 +751,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-crm-growth",
-      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 88,
         "grade": "Strong Fit",
@@ -767,7 +761,7 @@
           "code": "T4",
           "name": "CRM, Customer Lifecycle & Retention",
           "shortName": "CRM & Lifecycle",
-          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 40,
@@ -806,7 +800,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 74,
         "grade": "Good Fit",
@@ -816,7 +810,7 @@
           "code": "T2",
           "name": "Pricing, RGM & Category Management",
           "shortName": "Pricing & Category",
-          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -852,7 +846,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 84,
         "grade": "Strong Fit",
@@ -862,7 +856,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 40,
@@ -899,7 +893,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 74,
         "grade": "Good Fit",
@@ -909,7 +903,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -945,7 +939,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 87,
         "grade": "Strong Fit",
@@ -955,7 +949,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 39,
@@ -994,7 +988,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 74,
         "grade": "Good Fit",
@@ -1004,7 +998,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -1040,7 +1034,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-crm-growth",
-      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 74,
         "grade": "Good Fit",
@@ -1050,7 +1044,7 @@
           "code": "T4",
           "name": "CRM, Customer Lifecycle & Retention",
           "shortName": "CRM & Lifecycle",
-          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -1086,7 +1080,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 74,
         "grade": "Good Fit",
@@ -1096,7 +1090,7 @@
           "code": "T3",
           "name": "Marketing Opérationnel & Brand Activation",
           "shortName": "Marketing & Brand",
-          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -1132,7 +1126,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-retail-consulting",
-      "cvUsed": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 76,
         "grade": "Good Fit",
@@ -1142,7 +1136,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 32,
@@ -1180,7 +1174,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 71,
         "grade": "Good Fit",
@@ -1190,7 +1184,7 @@
           "code": "T3",
           "name": "Marketing Opérationnel & Brand Activation",
           "shortName": "Marketing & Brand",
-          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 23,
@@ -1227,7 +1221,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 75,
         "grade": "Good Fit",
@@ -1237,7 +1231,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -1274,7 +1268,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-crm-growth",
-      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 65,
         "grade": "Good Fit",
@@ -1284,7 +1278,7 @@
           "code": "T4",
           "name": "CRM, Customer Lifecycle & Retention",
           "shortName": "CRM & Lifecycle",
-          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 23,
@@ -1320,7 +1314,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 74,
         "grade": "Good Fit",
@@ -1330,7 +1324,7 @@
           "code": "T3",
           "name": "Marketing Opérationnel & Brand Activation",
           "shortName": "Marketing & Brand",
-          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -1366,7 +1360,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-pricing-rgm",
-      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 69,
         "grade": "Good Fit",
@@ -1376,7 +1370,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 28,
@@ -1414,7 +1408,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 63,
         "grade": "Stretch",
@@ -1424,7 +1418,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 19,
@@ -1459,7 +1453,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_EN_Business_Analyst_Data_Strategy_Consulting_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 54,
         "grade": "Stretch",
@@ -1469,7 +1463,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 14,
@@ -1501,7 +1495,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_EN_Business_Analyst_Data_Strategy_Consulting_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 63,
         "grade": "Stretch",
@@ -1511,7 +1505,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 19,
@@ -1546,7 +1540,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Consulting_Strategy_PMO_Transformation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 70,
         "grade": "Good Fit",
@@ -1556,7 +1550,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -1591,7 +1585,7 @@
       "status": "archived",
       "language": "en",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 69,
         "grade": "Good Fit",
@@ -1601,7 +1595,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 25,
@@ -1636,7 +1630,7 @@
       "status": "archived",
       "language": "fr",
       "trackId": "track-retail-consulting",
-      "cvUsed": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 72,
         "grade": "Good Fit",
@@ -1646,7 +1640,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 28,
@@ -1683,7 +1677,7 @@
       "status": "archived",
       "language": "fr",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 84,
         "grade": "Strong Fit",
@@ -1693,7 +1687,7 @@
           "code": "T3",
           "name": "Marketing Opérationnel & Brand Activation",
           "shortName": "Marketing & Brand",
-          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 40,
@@ -1730,7 +1724,7 @@
       "status": "archived",
       "language": "fr",
       "trackId": "track-crm-growth",
-      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 67,
         "grade": "Good Fit",
@@ -1740,7 +1734,7 @@
           "code": "T4",
           "name": "CRM, Customer Lifecycle & Retention",
           "shortName": "CRM & Lifecycle",
-          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 23,
@@ -1776,7 +1770,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 76,
         "grade": "Good Fit",
@@ -1786,7 +1780,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 28,
@@ -1824,7 +1818,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 63,
         "grade": "Stretch",
@@ -1834,7 +1828,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 19,
@@ -1869,7 +1863,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 78,
         "grade": "Good Fit",
@@ -1879,7 +1873,7 @@
           "code": "T3",
           "name": "Marketing Opérationnel & Brand Activation",
           "shortName": "Marketing & Brand",
-          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 34,
@@ -1916,7 +1910,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 69,
         "grade": "Good Fit",
@@ -1926,7 +1920,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 25,
@@ -1961,7 +1955,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-pricing-rgm",
-      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 86,
         "grade": "Strong Fit",
@@ -1971,7 +1965,7 @@
           "code": "T2",
           "name": "Pricing, RGM & Category Management",
           "shortName": "Pricing & Category",
-          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 34,
@@ -2010,7 +2004,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 74,
         "grade": "Good Fit",
@@ -2020,7 +2014,7 @@
           "code": "T3",
           "name": "Marketing Opérationnel & Brand Activation",
           "shortName": "Marketing & Brand",
-          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 30,
@@ -2056,7 +2050,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Consulting_Strategy_PMO_Transformation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 80,
         "grade": "Strong Fit",
@@ -2066,7 +2060,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 40,
@@ -2105,7 +2099,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 54,
         "grade": "Stretch",
@@ -2115,7 +2109,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 14,
@@ -2147,7 +2141,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-marketing-brand",
-      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 63,
         "grade": "Stretch",
@@ -2157,7 +2151,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 19,
@@ -2194,7 +2188,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-crm-growth",
-      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 76,
         "grade": "Good Fit",
@@ -2204,7 +2198,7 @@
           "code": "T4",
           "name": "CRM, Customer Lifecycle & Retention",
           "shortName": "CRM & Lifecycle",
-          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 32,
@@ -2242,7 +2236,7 @@
       "status": "shortlisted",
       "language": "en",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 59,
         "grade": "Stretch",
@@ -2252,7 +2246,7 @@
           "code": "T5",
           "name": "Retail Operations, Consulting & Strategy",
           "shortName": "Retail & Strategy",
-          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 19,
@@ -2286,7 +2280,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-pricing-rgm",
-      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 73,
         "grade": "Good Fit",
@@ -2296,7 +2290,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 25,
@@ -2332,7 +2326,7 @@
       "status": "shortlisted",
       "language": "fr",
       "trackId": "track-bi-performance",
-      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "cvUsed": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "match": {
         "score": 88,
         "grade": "Strong Fit",
@@ -2342,7 +2336,7 @@
           "code": "T1",
           "name": "Business Analysis & Commercial Performance",
           "shortName": "Business & Data",
-          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+          "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
         },
         "breakdown": {
           "trackFit": 40,

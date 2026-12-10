@@ -8,3 +8,4 @@ resources/cvs/*.pdf
 resources/cvs/*.docx
 resources/cvs/*.doc
 data/applications.json
+resources/candidate_photo.png

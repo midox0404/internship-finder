@@ -5,7 +5,7 @@
     "name": "Business Analysis & Commercial Performance",
     "shortName": "Business & Data",
     "priority": 1,
-    "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+    "cvFile": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
     "recommendedRoles": [
       "Business Analyst",
       "Analyste Performance Commerciale",
@@ -36,8 +36,8 @@
       "analytics",
       "tableau de bord"
     ],
-    "proofPointsFr": "Chez Mercedes-Benz Maroc (Auto-Nejma / BYD), j'ai consolidé sous Power Query +25 000 lignes de ventes multi-sources sur 5 concessions et bâti des dashboards Power Pivot (CA, marge brute, panier moyen) réduisant de 25% le délai de production des reportings.",
-    "proofPointsEn": "At Mercedes-Benz Morocco (Auto-Nejma / BYD), I consolidated 25,000+ multi-source transaction rows across 5 dealerships in Power Query and built Power Pivot KPI dashboards tracking revenue, gross margin, and basket size, cutting reporting turnaround time by 25%."
+    "proofPointsFr": "Chez Mercedes-Benz Maroc (Auto-Nejma / BYD), j'ai consolidé sous Power Query +1 million de lignes de ventes multi-sources sur 5 concessions et bâti des dashboards Power Pivot (CA, marge brute, panier moyen) réduisant de 25% le délai de production des reportings.",
+    "proofPointsEn": "At Mercedes-Benz Morocco (Auto-Nejma / BYD), I consolidated 1M+ multi-source transaction rows across 5 dealerships in Power Query and built Power Pivot KPI dashboards tracking revenue, gross margin, and basket size, cutting reporting turnaround time by 25%."
   },
   {
     "id": "track-pricing-rgm",
@@ -45,7 +45,7 @@
     "name": "Pricing, RGM & Category Management",
     "shortName": "Pricing & Category",
     "priority": 2,
-    "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+    "cvFile": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
     "recommendedRoles": [
       "Pricing Analyst",
       "Revenue Growth Management (RGM)",
@@ -80,7 +80,7 @@
     "name": "Marketing Opérationnel & Brand Activation",
     "shortName": "Marketing & Brand",
     "priority": 3,
-    "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+    "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
     "recommendedRoles": [
       "Assistant Chef de Produit",
       "Chargé de Marketing Opérationnel",
@@ -114,7 +114,7 @@
     "name": "CRM, Customer Lifecycle & Retention",
     "shortName": "CRM & Lifecycle",
     "priority": 4,
-    "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+    "cvFile": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
     "recommendedRoles": [
       "Junior CRM Specialist",
       "Customer Lifecycle & Retention Intern",
@@ -148,7 +148,7 @@
     "name": "Retail Operations, Consulting & Strategy",
     "shortName": "Retail & Strategy",
     "priority": 5,
-    "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+    "cvFile": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
     "recommendedRoles": [
       "Retail Performance Intern",
       "Junior Strategy / Management Consultant",
