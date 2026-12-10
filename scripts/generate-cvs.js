@@ -568,8 +568,8 @@ function buildHtml(spec, profile, photoDataUri) {
       <h2 class="sec-title">${isEn ? 'LANGUAGES' : 'LANGUES'}</h2>
       <div class="lang-row">
         <span><strong>${isEn ? 'Arabic :' : 'Arabe :'}</strong> ${isEn ? 'Native' : 'Langue maternelle'}</span>
-        <span><strong>${isEn ? 'French :' : 'Français :'}</strong> ${isEn ? 'Fluent (C1)' : 'Courant (C1)'}</span>
-        <span><strong>${isEn ? 'English :' : 'Anglais :'}</strong> ${isEn ? 'Professional (B2/C1)' : 'Professionnel (B2/C1)'}</span>
+        <span><strong>${isEn ? 'French :' : 'Français :'}</strong> ${isEn ? 'Advanced Professional' : 'Professionnel avancé'}</span>
+        <span><strong>${isEn ? 'English :' : 'Anglais :'}</strong> ${isEn ? 'Advanced Professional' : 'Professionnel avancé'}</span>
       </div>
     </section>
 

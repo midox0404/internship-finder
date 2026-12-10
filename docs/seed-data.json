@@ -72,11 +72,11 @@
         },
         {
           "name": "Français",
-          "level": "Courant (C1)"
+          "level": "Professionnel avancé"
         },
         {
           "name": "Anglais",
-          "level": "Professionnel (B2/C1)"
+          "level": "Professionnel avancé"
         }
       ]
     },
@@ -479,71 +479,71 @@
     {
       "name": "CV_04_EN_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 192048,
-      "updatedAt": "2026-12-10T14:04:40.829Z",
+      "sizeBytes": 192042,
+      "updatedAt": "2026-12-10T16:44:49.241Z",
       "downloadUrl": "./cvs/CV_04_EN_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 192506,
-      "updatedAt": "2026-12-10T14:04:39.929Z",
+      "sizeBytes": 192482,
+      "updatedAt": "2026-12-10T16:44:48.037Z",
       "downloadUrl": "./cvs/CV_04_FR_Retail_Operations_Trade_Category_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_03_EN_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 192538,
-      "updatedAt": "2026-12-10T14:04:39.061Z",
+      "sizeBytes": 192534,
+      "updatedAt": "2026-12-10T16:44:47.017Z",
       "downloadUrl": "./cvs/CV_03_EN_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 192815,
-      "updatedAt": "2026-12-10T14:04:38.205Z",
+      "sizeBytes": 192794,
+      "updatedAt": "2026-12-10T16:44:45.981Z",
       "downloadUrl": "./cvs/CV_03_FR_Consulting_Strategy_PMO_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 192958,
-      "updatedAt": "2026-12-10T14:04:37.325Z",
+      "sizeBytes": 192954,
+      "updatedAt": "2026-12-10T16:44:44.857Z",
       "downloadUrl": "./cvs/CV_02_EN_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 193391,
-      "updatedAt": "2026-12-10T14:04:36.473Z",
+      "sizeBytes": 193371,
+      "updatedAt": "2026-12-10T16:44:43.809Z",
       "downloadUrl": "./cvs/CV_02_FR_Business_Performance_Data_Pricing_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 193006,
-      "updatedAt": "2026-12-10T14:04:35.597Z",
+      "sizeBytes": 193000,
+      "updatedAt": "2026-12-10T16:44:42.633Z",
       "downloadUrl": "./cvs/CV_01_EN_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 193688,
-      "updatedAt": "2026-12-10T14:04:34.721Z",
+      "sizeBytes": 193664,
+      "updatedAt": "2026-12-10T16:44:41.577Z",
       "downloadUrl": "./cvs/CV_01_FR_Marketing_Brand_CRM_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_00_EN_Master_Plug_All_In_One_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 194627,
-      "updatedAt": "2026-12-10T14:04:33.829Z",
+      "sizeBytes": 194623,
+      "updatedAt": "2026-12-10T16:44:40.425Z",
       "downloadUrl": "./cvs/CV_00_EN_Master_Plug_All_In_One_Latrache_Hamidoullah.pdf"
     },
     {
       "name": "CV_00_FR_Master_Plug_Complet_Latrache_Hamidoullah.pdf",
       "ext": "PDF",
-      "sizeBytes": 195889,
-      "updatedAt": "2026-12-10T14:04:32.889Z",
+      "sizeBytes": 195869,
+      "updatedAt": "2026-12-10T16:44:39.389Z",
       "downloadUrl": "./cvs/CV_00_FR_Master_Plug_Complet_Latrache_Hamidoullah.pdf"
     }
   ],
