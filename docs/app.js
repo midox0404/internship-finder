@@ -682,8 +682,15 @@ async function generateKitForActive() {
     document.getElementById('kitClBody').value = kit.coverLetter.body;
     document.getElementById('kitEmailSubject').value = kit.outreachEmail.subject;
     document.getElementById('kitEmailBody').value = kit.outreachEmail.body;
+    const matchedCv = state.cvs.find((c) => c.name === kit.checklist.attachCv);
+    const cvHref = state.mode === 'server'
+      ? `/api/resources/cvs/${encodeURIComponent(kit.checklist.attachCv)}`
+      : (matchedCv?.dataUrl || matchedCv?.downloadUrl || '');
     document.getElementById('kitChecklist').innerHTML = `
-      <div><strong>Recommended CV:</strong> <code>${escapeHtml(kit.checklist.attachCv)}</code></div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+        <div><strong>Recommended CV:</strong> <code>${escapeHtml(kit.checklist.attachCv)}</code></div>
+        ${cvHref ? `<a class="btn btn-secondary btn-sm" href="${escapeHtml(cvHref)}" target="_blank" rel="noopener">Open / Download CV</a>` : ''}
+      </div>
       <div style="margin-top:6px;"><strong>Track:</strong> ${escapeHtml(kit.recommendedTrack)} (${kit.matchScore}% match)</div>
       <ul>${(kit.checklist.interviewAngles || []).map((line) => `<li>${escapeHtml(line)}</li>`).join('')}</ul>
     `;
@@ -823,7 +830,7 @@ function renderCvList() {
   wrap.innerHTML = state.cvs.map((cv) => {
     const dlHref = state.mode === 'server'
       ? `/api/resources/cvs/${encodeURIComponent(cv.name)}`
-      : (cv.dataUrl || '');
+      : (cv.dataUrl || cv.downloadUrl || '');
     return `
       <div class="cv-row">
         <div>
@@ -831,7 +838,7 @@ function renderCvList() {
           <div class="cell-company">${escapeHtml(cv.ext || 'PDF')} — ${formatBytes(cv.sizeBytes)} — ${(cv.updatedAt || '').slice(0, 10)}</div>
         </div>
         <div class="btn-row">
-          ${dlHref ? `<a class="btn btn-secondary btn-sm" href="${escapeHtml(dlHref)}" download="${escapeHtml(cv.name)}">Download</a>` : '<span class="chip chip-neutral">Reference only</span>'}
+          ${dlHref ? `<a class="btn btn-secondary btn-sm" href="${escapeHtml(dlHref)}" target="_blank" rel="noopener">Open</a><a class="btn btn-secondary btn-sm" href="${escapeHtml(dlHref)}" download="${escapeHtml(cv.name)}">Download</a>` : '<span class="chip chip-neutral">Reference only</span>'}
           <button class="btn btn-danger-ghost btn-sm" data-del-cv="${escapeHtml(cv.name)}">Delete</button>
         </div>
       </div>

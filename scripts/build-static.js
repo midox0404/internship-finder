@@ -31,7 +31,13 @@ const publicSeed = {
   tracks,
   templates,
   sources,
-  cvs: cvs.map(({ name, ext, sizeBytes, updatedAt }) => ({ name, ext, sizeBytes, updatedAt })),
+  cvs: cvs.map(({ name, ext, sizeBytes, updatedAt }) => ({
+    name,
+    ext,
+    sizeBytes,
+    updatedAt,
+    downloadUrl: `./cvs/${encodeURIComponent(name)}`
+  })),
   applications
 };
 
@@ -40,18 +46,28 @@ const privateSeed = {
   tracks,
   templates,
   sources,
-  cvs: cvs.map(({ name, ext, sizeBytes, updatedAt }) => ({ name, ext, sizeBytes, updatedAt })),
+  cvs: cvs.map(({ name, ext, sizeBytes, updatedAt }) => ({
+    name,
+    ext,
+    sizeBytes,
+    updatedAt,
+    downloadUrl: `./Renewed_CVs_PFE_2027/${encodeURIComponent(name)}`
+  })),
   applications
 };
 
 // 1. Build docs/ for GitHub Pages
 await fs.rm(DOCS_DIR, { recursive: true, force: true });
 await fs.mkdir(DOCS_DIR, { recursive: true });
+await fs.mkdir(path.join(DOCS_DIR, 'cvs'), { recursive: true });
 await fs.writeFile(path.join(DOCS_DIR, '.nojekyll'), '');
 await fs.copyFile(path.join(WEB_DIR, 'index.html'), path.join(DOCS_DIR, 'index.html'));
 await fs.copyFile(path.join(WEB_DIR, 'styles.css'), path.join(DOCS_DIR, 'styles.css'));
 await fs.copyFile(path.join(WEB_DIR, 'app.js'), path.join(DOCS_DIR, 'app.js'));
 await fs.copyFile(path.join(WEB_DIR, 'client-engine.js'), path.join(DOCS_DIR, 'client-engine.js'));
+for (const cv of cvs) {
+  await fs.copyFile(path.join(ROOT, 'resources', 'cvs', cv.name), path.join(DOCS_DIR, 'cvs', cv.name));
+}
 await fs.writeFile(path.join(DOCS_DIR, 'seed-data.json'), JSON.stringify(publicSeed, null, 2) + '\n', 'utf8');
 
 // 2. Also write privacy-safe profile example for repo
