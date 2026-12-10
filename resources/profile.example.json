@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "version": "1.0",
+    "lastRenewed": "2026-12-10",
+    "note": "Editable baseline profile. Renew anytime in the app's Resources Studio or by editing this file directly."
+  },
+  "identity": {
+    "fullName": "Hamidoullah LATRACHE",
+    "headline": "M2 MBA Marketing & Business Administration | Business Performance, Data & Commercial Strategy",
+    "targetSeason": "Stage PFE — Janvier 2027 (6 mois)",
+    "location": "Fès / Casablanca, Maroc",
+    "mobility": [
+      "Casablanca",
+      "Rabat",
+      "Tangier",
+      "Kenitra",
+      "Fès",
+      "France",
+      "UK",
+      "Remote"
+    ],
+    "phone": "",
+    "email": "",
+    "linkedin": "https://www.linkedin.com/in/hamidoullah-latrache-066496307"
+  },
+  "summary": {
+    "fr": "Étudiant en Master 2 MBA Marketing & Business Administration (FSJES Fès), alliant analyse de données commerciales (Power Query, Power Pivot, DAX, Excel avancé) et exécution marketing/retail sur le terrain (Mercedes-Benz Maroc, Marjane Group). Disponible dès janvier 2027 pour un stage PFE de 6 mois orienté performance commerciale, BI, pricing ou marketing opérationnel.",
+    "en": "Final-year MBA student in Marketing & Business Administration (FSJES Fès) combining commercial data analytics (Power Query, Power Pivot, DAX, advanced Excel) with hands-on automotive and retail execution (Mercedes-Benz Morocco, Marjane Group). Available from January 2027 for a 6-month graduation internship in Business Analysis, Commercial Performance, Pricing, or Marketing."
+  },
+  "skills": {
+    "dataAndBi": [
+      "Excel avancé",
+      "Power Query",
+      "Power Pivot",
+      "DAX",
+      "Power BI",
+      "TCD",
+      "ETL",
+      "KPI & Reporting",
+      "Dashboarding",
+      "Data Analysis",
+      "Business Analysis"
+    ],
+    "commercialAndMarketing": [
+      "Performance Commerciale",
+      "Analyse CA & Marge",
+      "Panier moyen",
+      "Pricing",
+      "Category Management",
+      "Trade Marketing",
+      "Marketing Opérationnel",
+      "CRM",
+      "WhatsApp Business",
+      "Merchandising",
+      "Retail Operations",
+      "Planogrammes"
+    ],
+    "tools": [
+      "Microsoft Excel",
+      "Power Query",
+      "Power Pivot",
+      "Power BI",
+      "1Confirmed (WhatsApp CRM)",
+      "Google Workspace",
+      "Canva"
+    ],
+    "languages": [
+      {
+        "name": "Arabe",
+        "level": "Natif"
+      },
+      {
+        "name": "Français",
+        "level": "Courant (C1)"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel (B2/C1)"
+      }
+    ]
+  },
+  "education": [
+    {
+      "degree": "Master MBA Marketing & Business Administration (M1–M2)",
+      "institution": "FSJES Fès — Université Sidi Mohamed Ben Abdellah",
+      "period": "2025 – 2027"
+    },
+    {
+      "degree": "Licence en Gestion",
+      "institution": "Faculté d'Économie et de Gestion — Béni Mellal (FEGBM)",
+      "period": "2024 – 2025"
+    },
+    {
+      "degree": "DEUG en Économie & Gestion",
+      "institution": "Faculté d'Économie et de Gestion — Béni Mellal (FEGBM)",
+      "period": "2021 – 2023"
+    }
+  ],
+  "experiences": [
+    {
+      "company": "Mercedes-Benz Maroc (Auto-Nejma / BYD Maroc)",
+      "role": "Marketing & Business Performance Intern (After-Sales / SAV)",
+      "period": "Juil. 2026 – Sep. 2026",
+      "location": "Maroc",
+      "highlights": [
+        "Consolidation et nettoyage ETL multi-sources sous Excel & Power Query (+25 000 lignes de transactions sur 5 concessions).",
+        "Modélisation Power Pivot (DAX) et dashboards KPI (CA, marge brute, panier moyen, coûts), réduisant de 25% le délai de reporting.",
+        "Modélisation tarifaire de 4 formules de contrats de service et packs d'entretien après-vente (3 leviers de rentabilité identifiés).",
+        "Déploiement et mesure de 6 campagnes CRM WhatsApp Business (1Confirmed) sur +500 clients VIP (22% de taux de réponse) et coordination de 12 briefs créatifs."
+      ]
+    },
+    {
+      "company": "Marjane Group",
+      "role": "Business Performance & Operations Intern",
+      "period": "Juil. 2024 – Sep. 2024",
+      "location": "Maroc",
+      "highlights": [
+        "Suivi hebdomadaire de 8 KPIs magasin (stocks, ruptures, démarque, planogrammes) sur 3 hypermarchés pilotes.",
+        "Standardisation des reportings Excel opérationnels générant un gain d'efficacité estimé à 15%.",
+        "Analyse des écarts d'inventaire et appui à l'exécution terrain en point de vente (POS)."
+      ]
+    },
+    {
+      "company": "Universal Industrial Steel",
+      "role": "Marketing & Recruitment Coordinator Intern",
+      "period": "Juil. 2023 – Août 2023",
+      "location": "Casablanca, Maroc",
+      "highlights": [
+        "Digitalisation et audit des dossiers RH pour 40 collaborateurs.",
+        "Suivi statistique du pipeline de recrutement (+80 candidatures présélectionnées) et standardisation du reporting interne."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Plateforme de réservation de terrains de football",
+      "summary": "Étude des besoins utilisateurs, modèle économique, parcours UX et stratégie de déploiement."
+    },
+    {
+      "name": "Accompagnement digital de commerces locaux",
+      "summary": "Création de contenu, gestion des réseaux sociaux et visibilité locale pour cafés et PME."
+    }
+  ]
+}

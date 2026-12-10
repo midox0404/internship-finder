@@ -1,0 +1,22 @@
+{
+  "coverLetter": {
+    "fr": {
+      "subject": "Candidature Stage PFE (Janvier 2027) — {{role}} — {{fullName}}",
+      "body": "Madame, Monsieur,\n\nLa maîtrise de la performance commerciale et la traduction rapide de la donnée en décisions opérationnelles sont aujourd'hui décisives pour {{company}}, en particulier sur un poste de {{role}} à {{location}}. C'est avec l'objectif d'apporter une valeur concrète dès les premières semaines que je vous propose ma candidature pour un stage PFE de 6 mois à compter de janvier 2027.\n\nActuellement en Master 2 MBA Marketing & Business Administration à la FSJES de Fès, je combine une solide compréhension des réalités commerciales terrain avec une pratique quotidienne des outils d'analyse et de reporting (Excel avancé, Power Query, Power Pivot, DAX).\n\n{{trackProof}}\n\nPar ailleurs, mon expérience opérationnelle chez Marjane Group (suivi de 8 KPIs magasin sur 3 hypermarchés pilotes, gain de 15% sur le reporting interne) m'a appris à travailler au rythme des équipes terrain et à structurer des indicateurs réellement exploitables par les managers.\n\nPour ce stage PFE chez {{company}}, je souhaite m'investir pleinement sur vos priorités autour de {{topKeywords}} afin de fiabiliser vos analyses, accélérer vos reportings et appuyer vos décisions business.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail mes réalisations.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{fullName}}\n{{phone}} | {{email}}\n{{linkedin}}"
+    },
+    "en": {
+      "subject": "Application: {{role}} (PFE / Graduation Internship — Jan 2027) — {{fullName}}",
+      "body": "Dear Hiring Team,\n\nTurning operational and commercial data into clear, timely business decisions is critical for {{company}}, especially in a {{role}} position in {{location}}. Completing my final year of the MBA in Marketing & Business Administration at FSJES Fès, I am applying for a 6-month graduation internship (Stage PFE) starting in January 2027.\n\nMy experience bridges commercial execution with hands-on analytics across automotive and large-scale retail:\n\n- {{trackProof}}\n- At Marjane Group, I tracked 8 store-level KPIs (stockouts, shrinkage, planograms) across 3 pilot hypermarkets and standardized Excel reporting workflows, saving roughly 15% in daily reporting time.\n\nDuring this internship at {{company}}, I aim to contribute immediately on {{topKeywords}} — building reliable dashboards, clarifying commercial drivers, and supporting your team with structured, decision-ready analysis.\n\nI would welcome the opportunity to discuss how my background aligns with your upcoming priorities.\n\nSincerely,\n\n{{fullName}}\n{{phone}} | {{email}}\n{{linkedin}}"
+    }
+  },
+  "outreachEmail": {
+    "fr": {
+      "subject": "Stage PFE Janvier 2027 — {{role}} — {{fullName}}",
+      "body": "Bonjour,\n\nJe vous adresse ma candidature pour le poste de {{role}} chez {{company}} ({{location}}), dans le cadre de mon stage PFE de 6 mois à partir de janvier 2027.\n\nÉtudiant en M2 MBA Marketing & Business Administration (FSJES Fès), j'ai récemment mené des missions analytiques et commerciales chez Mercedes-Benz Maroc (Power Query / Power Pivot, dashboards KPI, pricing & CRM) et Marjane Group (performance retail).\n\nVous trouverez ci-joint mon CV ({{cvName}}) ainsi que ma lettre de motivation adaptée à vos enjeux ({{topKeywords}}).\n\nSeriez-vous disponible pour un court échange cette semaine ?\n\nBien cordialement,\n{{fullName}}\n{{phone}} | {{linkedin}}"
+    },
+    "en": {
+      "subject": "PFE / 2027 Internship Application — {{role}} — {{fullName}}",
+      "body": "Hello,\n\nI am writing to apply for the {{role}} opportunity at {{company}} ({{location}}) for my 6-month graduation internship starting January 2027.\n\nAs an M2 MBA student in Marketing & Business Administration (FSJES Fès) with hands-on experience at Mercedes-Benz Morocco (Power Query/Power Pivot KPI dashboards, aftersales pricing, CRM) and Marjane Group (retail performance), I can contribute quickly on {{topKeywords}}.\n\nPlease find my resume ({{cvName}}) and tailored cover letter attached. I would be glad to connect for a brief call at your convenience.\n\nBest regards,\n{{fullName}}\n{{phone}} | {{linkedin}}"
+    }
+  }
+}

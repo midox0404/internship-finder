@@ -1,0 +1,10 @@
+node_modules/
+*.tmp
+.DS_Store
+
+# Keep personal private contact data & binary CVs out of public git
+resources/profile.json
+resources/cvs/*.pdf
+resources/cvs/*.docx
+resources/cvs/*.doc
+data/applications.json

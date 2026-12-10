@@ -1,0 +1,2370 @@
+{
+  "profile": {
+    "meta": {
+      "version": "1.0",
+      "lastRenewed": "2026-12-10",
+      "note": "Editable baseline profile. Renew anytime in the app's Resources Studio or by editing this file directly."
+    },
+    "identity": {
+      "fullName": "Hamidoullah LATRACHE",
+      "headline": "M2 MBA Marketing & Business Administration | Business Performance, Data & Commercial Strategy",
+      "targetSeason": "Stage PFE — Janvier 2027 (6 mois)",
+      "location": "Fès / Casablanca, Maroc",
+      "mobility": [
+        "Casablanca",
+        "Rabat",
+        "Tangier",
+        "Kenitra",
+        "Fès",
+        "France",
+        "UK",
+        "Remote"
+      ],
+      "phone": "",
+      "email": "",
+      "linkedin": "https://www.linkedin.com/in/hamidoullah-latrache-066496307"
+    },
+    "summary": {
+      "fr": "Étudiant en Master 2 MBA Marketing & Business Administration (FSJES Fès), alliant analyse de données commerciales (Power Query, Power Pivot, DAX, Excel avancé) et exécution marketing/retail sur le terrain (Mercedes-Benz Maroc, Marjane Group). Disponible dès janvier 2027 pour un stage PFE de 6 mois orienté performance commerciale, BI, pricing ou marketing opérationnel.",
+      "en": "Final-year MBA student in Marketing & Business Administration (FSJES Fès) combining commercial data analytics (Power Query, Power Pivot, DAX, advanced Excel) with hands-on automotive and retail execution (Mercedes-Benz Morocco, Marjane Group). Available from January 2027 for a 6-month graduation internship in Business Analysis, Commercial Performance, Pricing, or Marketing."
+    },
+    "skills": {
+      "dataAndBi": [
+        "Excel avancé",
+        "Power Query",
+        "Power Pivot",
+        "DAX",
+        "Power BI",
+        "TCD",
+        "ETL",
+        "KPI & Reporting",
+        "Dashboarding",
+        "Data Analysis",
+        "Business Analysis"
+      ],
+      "commercialAndMarketing": [
+        "Performance Commerciale",
+        "Analyse CA & Marge",
+        "Panier moyen",
+        "Pricing",
+        "Category Management",
+        "Trade Marketing",
+        "Marketing Opérationnel",
+        "CRM",
+        "WhatsApp Business",
+        "Merchandising",
+        "Retail Operations",
+        "Planogrammes"
+      ],
+      "tools": [
+        "Microsoft Excel",
+        "Power Query",
+        "Power Pivot",
+        "Power BI",
+        "1Confirmed (WhatsApp CRM)",
+        "Google Workspace",
+        "Canva"
+      ],
+      "languages": [
+        {
+          "name": "Arabe",
+          "level": "Natif"
+        },
+        {
+          "name": "Français",
+          "level": "Courant (C1)"
+        },
+        {
+          "name": "Anglais",
+          "level": "Professionnel (B2/C1)"
+        }
+      ]
+    },
+    "education": [
+      {
+        "degree": "Master MBA Marketing & Business Administration (M1–M2)",
+        "institution": "FSJES Fès — Université Sidi Mohamed Ben Abdellah",
+        "period": "2025 – 2027"
+      },
+      {
+        "degree": "Licence en Gestion",
+        "institution": "Faculté d'Économie et de Gestion — Béni Mellal (FEGBM)",
+        "period": "2024 – 2025"
+      },
+      {
+        "degree": "DEUG en Économie & Gestion",
+        "institution": "Faculté d'Économie et de Gestion — Béni Mellal (FEGBM)",
+        "period": "2021 – 2023"
+      }
+    ],
+    "experiences": [
+      {
+        "company": "Mercedes-Benz Maroc (Auto-Nejma / BYD Maroc)",
+        "role": "Marketing & Business Performance Intern (After-Sales / SAV)",
+        "period": "Juil. 2026 – Sep. 2026",
+        "location": "Maroc",
+        "highlights": [
+          "Consolidation et nettoyage ETL multi-sources sous Excel & Power Query (+25 000 lignes de transactions sur 5 concessions).",
+          "Modélisation Power Pivot (DAX) et dashboards KPI (CA, marge brute, panier moyen, coûts), réduisant de 25% le délai de reporting.",
+          "Modélisation tarifaire de 4 formules de contrats de service et packs d'entretien après-vente (3 leviers de rentabilité identifiés).",
+          "Déploiement et mesure de 6 campagnes CRM WhatsApp Business (1Confirmed) sur +500 clients VIP (22% de taux de réponse) et coordination de 12 briefs créatifs."
+        ]
+      },
+      {
+        "company": "Marjane Group",
+        "role": "Business Performance & Operations Intern",
+        "period": "Juil. 2024 – Sep. 2024",
+        "location": "Maroc",
+        "highlights": [
+          "Suivi hebdomadaire de 8 KPIs magasin (stocks, ruptures, démarque, planogrammes) sur 3 hypermarchés pilotes.",
+          "Standardisation des reportings Excel opérationnels générant un gain d'efficacité estimé à 15%.",
+          "Analyse des écarts d'inventaire et appui à l'exécution terrain en point de vente (POS)."
+        ]
+      },
+      {
+        "company": "Universal Industrial Steel",
+        "role": "Marketing & Recruitment Coordinator Intern",
+        "period": "Juil. 2023 – Août 2023",
+        "location": "Casablanca, Maroc",
+        "highlights": [
+          "Digitalisation et audit des dossiers RH pour 40 collaborateurs.",
+          "Suivi statistique du pipeline de recrutement (+80 candidatures présélectionnées) et standardisation du reporting interne."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Plateforme de réservation de terrains de football",
+        "summary": "Étude des besoins utilisateurs, modèle économique, parcours UX et stratégie de déploiement."
+      },
+      {
+        "name": "Accompagnement digital de commerces locaux",
+        "summary": "Création de contenu, gestion des réseaux sociaux et visibilité locale pour cafés et PME."
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "track-bi-performance",
+      "code": "T1",
+      "name": "Business Analysis & Commercial Performance",
+      "shortName": "Business & Data",
+      "priority": 1,
+      "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "recommendedRoles": [
+        "Business Analyst",
+        "Analyste Performance Commerciale",
+        "Data Analyst",
+        "Contrôleur de Gestion Commercial",
+        "BI Analyst"
+      ],
+      "keywords": [
+        "power query",
+        "power pivot",
+        "power bi",
+        "dax",
+        "excel",
+        "tcd",
+        "etl",
+        "business analyst",
+        "data analyst",
+        "kpi",
+        "dashboard",
+        "reporting",
+        "performance commerciale",
+        "chiffre d'affaires",
+        "marge",
+        "sql",
+        "bi",
+        "business intelligence",
+        "contrôle de gestion",
+        "analytics",
+        "tableau de bord"
+      ],
+      "proofPointsFr": "Chez Mercedes-Benz Maroc (Auto-Nejma / BYD), j'ai consolidé sous Power Query +25 000 lignes de ventes multi-sources sur 5 concessions et bâti des dashboards Power Pivot (CA, marge brute, panier moyen) réduisant de 25% le délai de production des reportings.",
+      "proofPointsEn": "At Mercedes-Benz Morocco (Auto-Nejma / BYD), I consolidated 25,000+ multi-source transaction rows across 5 dealerships in Power Query and built Power Pivot KPI dashboards tracking revenue, gross margin, and basket size, cutting reporting turnaround time by 25%."
+    },
+    {
+      "id": "track-pricing-rgm",
+      "code": "T2",
+      "name": "Pricing, RGM & Category Management",
+      "shortName": "Pricing & Category",
+      "priority": 2,
+      "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "recommendedRoles": [
+        "Pricing Analyst",
+        "Revenue Growth Management (RGM)",
+        "Category Manager Junior",
+        "Trade Marketing & Pricing"
+      ],
+      "keywords": [
+        "pricing",
+        "tarification",
+        "rgm",
+        "revenue growth",
+        "category management",
+        "trade marketing",
+        "marge",
+        "rentabilité",
+        "élasticité",
+        "panier moyen",
+        "promotions",
+        "benchmark",
+        "pack",
+        "fmcg",
+        "gms",
+        "assortiment",
+        "négociation"
+      ],
+      "proofPointsFr": "J'ai modélisé 4 formules tarifaires de packs d'entretien après-vente chez Mercedes-Benz Maroc (3 leviers de rentabilité identifiés) et suivi l'exécution GMS, les planogrammes et la rotation sur 3 hypermarchés pilotes chez Marjane Group.",
+      "proofPointsEn": "I modeled 4 aftersales service pack pricing structures at Mercedes-Benz Morocco (identifying 3 profitability levers) and tracked store planograms, promotions, and stock rotation across 3 pilot hypermarkets at Marjane Group."
+    },
+    {
+      "id": "track-marketing-brand",
+      "code": "T3",
+      "name": "Marketing Opérationnel & Brand Activation",
+      "shortName": "Marketing & Brand",
+      "priority": 3,
+      "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "recommendedRoles": [
+        "Assistant Chef de Produit",
+        "Chargé de Marketing Opérationnel",
+        "Brand Operations Intern",
+        "Trade Marketer Junior"
+      ],
+      "keywords": [
+        "marketing opérationnel",
+        "chef de produit",
+        "product manager",
+        "brand",
+        "marque",
+        "campagne",
+        "activation",
+        "brief",
+        "agence",
+        "plv",
+        "pos",
+        "communication",
+        "lancement",
+        "go-to-market",
+        "digital marketing",
+        "roi"
+      ],
+      "proofPointsFr": "Chez Mercedes-Benz Maroc, j'ai piloté 12 briefs créatifs et prestataires PLV dans le respect strict des chartes de marque, tout en mesurant le ROI de 6 actions marketing commerciales.",
+      "proofPointsEn": "At Mercedes-Benz Morocco, I coordinated 12 creative agency briefs and POS activations under strict brand guidelines while tracking conversion across 6 commercial marketing campaigns."
+    },
+    {
+      "id": "track-crm-growth",
+      "code": "T4",
+      "name": "CRM, Customer Lifecycle & Retention",
+      "shortName": "CRM & Lifecycle",
+      "priority": 4,
+      "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "recommendedRoles": [
+        "Junior CRM Specialist",
+        "Customer Lifecycle & Retention Intern",
+        "Growth & Direct Marketing"
+      ],
+      "keywords": [
+        "crm",
+        "rétention",
+        "retention",
+        "fidélisation",
+        "loyalty",
+        "lifecycle",
+        "segmentation",
+        "whatsapp",
+        "emailing",
+        "marketing direct",
+        "conversion",
+        "churn",
+        "acquisition",
+        "lead",
+        "client",
+        "cx",
+        "customer experience"
+      ],
+      "proofPointsFr": "J'ai conçu et piloté 6 campagnes CRM ciblées via WhatsApp Business (1Confirmed) auprès de +500 clients VIP chez Mercedes-Benz Maroc, atteignant un taux de réponse de 22% (contre ~4% en emailing classique).",
+      "proofPointsEn": "I designed and executed 6 segmented WhatsApp Business CRM campaigns (1Confirmed) targeting 500+ VIP clients at Mercedes-Benz Morocco, achieving a 22% response rate versus a ~4% email baseline."
+    },
+    {
+      "id": "track-retail-consulting",
+      "code": "T5",
+      "name": "Retail Operations, Consulting & Strategy",
+      "shortName": "Retail & Strategy",
+      "priority": 5,
+      "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "recommendedRoles": [
+        "Retail Performance Intern",
+        "Junior Strategy / Management Consultant",
+        "PMO & Transformation Intern",
+        "Operations Analyst"
+      ],
+      "keywords": [
+        "retail",
+        "magasin",
+        "hypermarché",
+        "supply chain",
+        "stock",
+        "rupture",
+        "démarque",
+        "opérations",
+        "operations",
+        "consulting",
+        "conseil",
+        "stratégie",
+        "strategy",
+        "pmo",
+        "transformation",
+        "process",
+        "optimisation",
+        "réseau"
+      ],
+      "proofPointsFr": "Chez Marjane Group, j'ai suivi 8 KPIs opérationnels sur 3 hypermarchés pilotes et standardisé les flux de reporting Excel (-15% de temps de traitement), complété par une approche structurée de pilotage commercial chez Mercedes-Benz Maroc.",
+      "proofPointsEn": "At Marjane Group, I monitored 8 store-level KPIs across 3 pilot hypermarkets and standardized Excel reporting workflows (saving ~15% in daily reporting time), complemented by multi-dealership commercial analytics at Mercedes-Benz Morocco."
+    }
+  ],
+  "templates": {
+    "coverLetter": {
+      "fr": {
+        "subject": "Candidature Stage PFE (Janvier 2027) — {{role}} — {{fullName}}",
+        "body": "Madame, Monsieur,\n\nLa maîtrise de la performance commerciale et la traduction rapide de la donnée en décisions opérationnelles sont aujourd'hui décisives pour {{company}}, en particulier sur un poste de {{role}} à {{location}}. C'est avec l'objectif d'apporter une valeur concrète dès les premières semaines que je vous propose ma candidature pour un stage PFE de 6 mois à compter de janvier 2027.\n\nActuellement en Master 2 MBA Marketing & Business Administration à la FSJES de Fès, je combine une solide compréhension des réalités commerciales terrain avec une pratique quotidienne des outils d'analyse et de reporting (Excel avancé, Power Query, Power Pivot, DAX).\n\n{{trackProof}}\n\nPar ailleurs, mon expérience opérationnelle chez Marjane Group (suivi de 8 KPIs magasin sur 3 hypermarchés pilotes, gain de 15% sur le reporting interne) m'a appris à travailler au rythme des équipes terrain et à structurer des indicateurs réellement exploitables par les managers.\n\nPour ce stage PFE chez {{company}}, je souhaite m'investir pleinement sur vos priorités autour de {{topKeywords}} afin de fiabiliser vos analyses, accélérer vos reportings et appuyer vos décisions business.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail mes réalisations.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{fullName}}\n{{phone}} | {{email}}\n{{linkedin}}"
+      },
+      "en": {
+        "subject": "Application: {{role}} (PFE / Graduation Internship — Jan 2027) — {{fullName}}",
+        "body": "Dear Hiring Team,\n\nTurning operational and commercial data into clear, timely business decisions is critical for {{company}}, especially in a {{role}} position in {{location}}. Completing my final year of the MBA in Marketing & Business Administration at FSJES Fès, I am applying for a 6-month graduation internship (Stage PFE) starting in January 2027.\n\nMy experience bridges commercial execution with hands-on analytics across automotive and large-scale retail:\n\n- {{trackProof}}\n- At Marjane Group, I tracked 8 store-level KPIs (stockouts, shrinkage, planograms) across 3 pilot hypermarkets and standardized Excel reporting workflows, saving roughly 15% in daily reporting time.\n\nDuring this internship at {{company}}, I aim to contribute immediately on {{topKeywords}} — building reliable dashboards, clarifying commercial drivers, and supporting your team with structured, decision-ready analysis.\n\nI would welcome the opportunity to discuss how my background aligns with your upcoming priorities.\n\nSincerely,\n\n{{fullName}}\n{{phone}} | {{email}}\n{{linkedin}}"
+      }
+    },
+    "outreachEmail": {
+      "fr": {
+        "subject": "Stage PFE Janvier 2027 — {{role}} — {{fullName}}",
+        "body": "Bonjour,\n\nJe vous adresse ma candidature pour le poste de {{role}} chez {{company}} ({{location}}), dans le cadre de mon stage PFE de 6 mois à partir de janvier 2027.\n\nÉtudiant en M2 MBA Marketing & Business Administration (FSJES Fès), j'ai récemment mené des missions analytiques et commerciales chez Mercedes-Benz Maroc (Power Query / Power Pivot, dashboards KPI, pricing & CRM) et Marjane Group (performance retail).\n\nVous trouverez ci-joint mon CV ({{cvName}}) ainsi que ma lettre de motivation adaptée à vos enjeux ({{topKeywords}}).\n\nSeriez-vous disponible pour un court échange cette semaine ?\n\nBien cordialement,\n{{fullName}}\n{{phone}} | {{linkedin}}"
+      },
+      "en": {
+        "subject": "PFE / 2027 Internship Application — {{role}} — {{fullName}}",
+        "body": "Hello,\n\nI am writing to apply for the {{role}} opportunity at {{company}} ({{location}}) for my 6-month graduation internship starting January 2027.\n\nAs an M2 MBA student in Marketing & Business Administration (FSJES Fès) with hands-on experience at Mercedes-Benz Morocco (Power Query/Power Pivot KPI dashboards, aftersales pricing, CRM) and Marjane Group (retail performance), I can contribute quickly on {{topKeywords}}.\n\nPlease find my resume ({{cvName}}) and tailored cover letter attached. I would be glad to connect for a brief call at your convenience.\n\nBest regards,\n{{fullName}}\n{{phone}} | {{linkedin}}"
+      }
+    }
+  },
+  "sources": {
+    "liveFeeds": [
+      {
+        "id": "remotive",
+        "name": "Remotive Public API",
+        "type": "remotive",
+        "enabled": true,
+        "categories": [
+          "marketing",
+          "data",
+          "business",
+          "product"
+        ],
+        "note": "Open remote jobs/internships API (no key required)"
+      },
+      {
+        "id": "arbeitnow",
+        "name": "Arbeitnow Public Job Board API",
+        "type": "arbeitnow",
+        "enabled": true,
+        "note": "European & international open listings API (no key required)"
+      },
+      {
+        "id": "themuse",
+        "name": "The Muse Public API",
+        "type": "themuse",
+        "enabled": true,
+        "note": "Corporate internships & entry-level roles (Marketing, Data, Business)"
+      }
+    ],
+    "targetedPortals": [
+      {
+        "id": "linkedin-ma-pfe",
+        "name": "LinkedIn Jobs — Stage PFE Maroc",
+        "region": "Morocco",
+        "category": "Job Board",
+        "urlTemplate": "https://www.linkedin.com/jobs/search/?keywords={{query}}&location=Morocco&f_TPR=r2592000",
+        "defaultQuery": "Stage PFE Business Analyst OR Marketing OR Data"
+      },
+      {
+        "id": "rekrute-ma",
+        "name": "ReKrute.com — Stages Maroc",
+        "region": "Morocco",
+        "category": "Job Board",
+        "urlTemplate": "https://www.rekrute.com/offres.html?st=d&keywordNew=1&keyword={{query}}",
+        "defaultQuery": "stage pfe marketing data"
+      },
+      {
+        "id": "emploi-ma",
+        "name": "Emploi.ma — Stages",
+        "region": "Morocco",
+        "category": "Job Board",
+        "urlTemplate": "https://www.emploi.ma/recherche-jobs-maroc/{{query}}",
+        "defaultQuery": "stage-pfe"
+      },
+      {
+        "id": "wttj-fr",
+        "name": "Welcome to the Jungle — Stage Fin d'Études",
+        "region": "France",
+        "category": "Job Board",
+        "urlTemplate": "https://www.welcometothejungle.com/fr/jobs?query={{query}}&refinementList%5Bcontract_type%5D%5B%5D=internship",
+        "defaultQuery": "Business Analyst Marketing Data 2027"
+      },
+      {
+        "id": "renault-careers",
+        "name": "Renault Group Careers (Maroc)",
+        "region": "Morocco",
+        "category": "Automotive",
+        "urlTemplate": "https://www.renaultgroup.com/talents/nos-offres/?search={{query}}",
+        "defaultQuery": "Maroc stage"
+      },
+      {
+        "id": "stellantis-careers",
+        "name": "Stellantis Careers (Morocco)",
+        "region": "Morocco",
+        "category": "Automotive",
+        "urlTemplate": "https://careers.stellantis.com/search-jobs/{{query}}",
+        "defaultQuery": "Morocco intern"
+      },
+      {
+        "id": "loreal-careers",
+        "name": "L'Oréal Careers (Morocco)",
+        "region": "Morocco",
+        "category": "FMCG & Beauty",
+        "urlTemplate": "https://careers.loreal.com/en_US/jobs/SearchJobs/{{query}}",
+        "defaultQuery": "Morocco intern"
+      },
+      {
+        "id": "danone-careers",
+        "name": "Danone / Centrale Danone Careers",
+        "region": "Morocco",
+        "category": "FMCG & Beauty",
+        "urlTemplate": "https://careers.danone.com/en-global/jobs.html?search={{query}}",
+        "defaultQuery": "Morocco"
+      },
+      {
+        "id": "orange-jobs",
+        "name": "Orange Jobs (Maroc)",
+        "region": "Morocco",
+        "category": "Telecom & Tech",
+        "urlTemplate": "https://orange.jobs/jobs/v3/offers?keyword={{query}}",
+        "defaultQuery": "Maroc stage"
+      },
+      {
+        "id": "capgemini-careers",
+        "name": "Capgemini Careers (Morocco)",
+        "region": "Morocco",
+        "category": "Consulting",
+        "urlTemplate": "https://www.capgemini.com/careers/join-capgemini/job-search/?search_term={{query}}&country_code=ma-en",
+        "defaultQuery": "stage PFE"
+      },
+      {
+        "id": "deloitte-ma",
+        "name": "Deloitte Maroc Careers",
+        "region": "Morocco",
+        "category": "Consulting",
+        "urlTemplate": "https://apply.deloitte.com/careers/SearchJobs/{{query}}",
+        "defaultQuery": "Morocco intern"
+      },
+      {
+        "id": "pg-careers",
+        "name": "Procter & Gamble Careers (Morocco)",
+        "region": "Morocco",
+        "category": "FMCG & Beauty",
+        "urlTemplate": "https://www.pgcareers.com/global/en/search-results?keywords={{query}}",
+        "defaultQuery": "Morocco intern"
+      }
+    ]
+  },
+  "cvs": [
+    {
+      "name": "CV_Trade_Marketing_Category_Management_FMCG_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 310373,
+      "updatedAt": "2026-12-10T10:58:10.262Z"
+    },
+    {
+      "name": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 308902,
+      "updatedAt": "2026-12-10T10:58:10.258Z"
+    },
+    {
+      "name": "CV_Marketing_Digital_Brand_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 310985,
+      "updatedAt": "2026-12-10T10:58:10.254Z"
+    },
+    {
+      "name": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 309910,
+      "updatedAt": "2026-12-10T10:58:10.254Z"
+    },
+    {
+      "name": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 304028,
+      "updatedAt": "2026-12-10T10:58:10.250Z"
+    },
+    {
+      "name": "CV_EN_Business_Analyst_Data_Strategy_Consulting_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 303958,
+      "updatedAt": "2026-12-10T10:58:10.246Z"
+    },
+    {
+      "name": "CV_Consulting_Strategy_PMO_Transformation_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 308185,
+      "updatedAt": "2026-12-10T10:58:10.242Z"
+    },
+    {
+      "name": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 308894,
+      "updatedAt": "2026-12-10T10:58:10.242Z"
+    },
+    {
+      "name": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 308837,
+      "updatedAt": "2026-12-10T10:58:10.238Z"
+    },
+    {
+      "name": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 309100,
+      "updatedAt": "2026-12-10T10:58:10.234Z"
+    },
+    {
+      "name": "CV_Automotive_Product_Aftersales_Mobility_Latrache_Hamidoullah.pdf",
+      "ext": "PDF",
+      "sizeBytes": 309624,
+      "updatedAt": "2026-12-10T10:58:10.230Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "APP-001",
+      "title": "Stage PFE - Assistant Chef de Produit & Performance Commerciale",
+      "company": "Renault Group Maroc",
+      "location": "Casablanca (Ain Sebaa)",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "careers.renaultgroup.com / LinkedIn",
+      "applyUrl": "https://careers.renaultgroup.com",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-20",
+      "contact": "Direction Marketing & Ventes",
+      "description": "Stage PFE - Assistant Chef de Produit & Performance Commerciale — Renault Group Maroc — Track 3: Business Performance & Data — Stage PFE (Jan 2027) — Direction Marketing & Ventes — Direct automotive transfer from Mercedes-Benz/BYD; emphasize Power Query CA/margin dashboards",
+      "notes": "Direct automotive transfer from Mercedes-Benz/BYD; emphasize Power Query CA/margin dashboards",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 82,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 34,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "power query",
+          "dashboard",
+          "performance commerciale",
+          "Power Query",
+          "Performance Commerciale"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Business & Data. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-002",
+      "title": "Stage PFE - Assistant Trade Marketing & Category Management",
+      "company": "L'Oréal Maroc",
+      "location": "Casablanca (Sidi Maarouf)",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "loreallnk.wd3.myworkdayjobs.com",
+      "applyUrl": "https://loreallnk.wd3.myworkdayjobs.com",
+      "deadline": "2026-12-01",
+      "appliedDate": "",
+      "followUpDate": "2026-11-18",
+      "contact": "Talent Acquisition FMCG",
+      "description": "Stage PFE - Assistant Trade Marketing & Category Management — L'Oréal Maroc — Track 4: Pricing & Category Management — Stage PFE (Jan 2027) — Talent Acquisition FMCG — Leverage Marjane POS execution + pricing models from automotive service packs",
+      "notes": "Leverage Marjane POS execution + pricing models from automotive service packs",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-pricing-rgm",
+      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 92,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-pricing-rgm",
+          "code": "T2",
+          "name": "Pricing, RGM & Category Management",
+          "shortName": "Pricing & Category",
+          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 40,
+          "profileSkills": 22,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "pricing",
+          "category management",
+          "trade marketing",
+          "pack",
+          "fmcg",
+          "Pricing",
+          "Category Management",
+          "Trade Marketing"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Pricing & Category. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-003",
+      "title": "Stage PFE - Assistant Revenue Growth Management & Pricing",
+      "company": "Centrale Danone (Danone Maroc)",
+      "location": "Casablanca (Twin Center)",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "danone.com/careers",
+      "applyUrl": "https://danone.com/careers",
+      "deadline": "2026-12-10",
+      "appliedDate": "",
+      "followUpDate": "2026-11-22",
+      "contact": "RGM & Commercial Finance",
+      "description": "Stage PFE - Assistant Revenue Growth Management & Pricing — Centrale Danone (Danone Maroc) — Track 4: Pricing & Category Management — Stage PFE (Jan 2027) — RGM & Commercial Finance — Focus on price elasticity",
+      "notes": "Focus on price elasticity",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-pricing-rgm",
+      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 88,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-pricing-rgm",
+          "code": "T2",
+          "name": "Pricing, RGM & Category Management",
+          "shortName": "Pricing & Category",
+          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 40,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "pricing",
+          "rgm",
+          "revenue growth",
+          "category management",
+          "Pricing",
+          "Category Management"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Pricing & Category. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-004",
+      "title": "Stage PFE - Contrôleur de Gestion Commercial & Performance Retail",
+      "company": "Marjane Group (Siège)",
+      "location": "Casablanca (Sidi Maarouf)",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "Recrutement Interne / Rekrute",
+      "applyUrl": "",
+      "deadline": "2026-11-30",
+      "appliedDate": "",
+      "followUpDate": "2026-11-15",
+      "contact": "Direction Performance & Opérations Réseau",
+      "description": "Stage PFE - Contrôleur de Gestion Commercial & Performance Retail — Marjane Group (Siège) — Track 5: Retail Operations & Performance — Stage PFE (Jan 2027) — Direction Performance & Opérations Réseau — Direct alumni advantage (ex-Marjane intern); pitch automated store-level KPI reporting",
+      "notes": "Direct alumni advantage (ex-Marjane intern); pitch automated store-level KPI reporting",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-retail-consulting",
+      "cvUsed": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 83,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 39,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "retail",
+          "opérations",
+          "operations",
+          "réseau",
+          "Retail Operations"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Retail & Strategy. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-005",
+      "title": "Stage PFE - Junior CRM & Customer Lifecycle Specialist",
+      "company": "Orange Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "orange.jobs / LinkedIn",
+      "applyUrl": "https://orange.jobs",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-25",
+      "contact": "Pôle Marketing Grand Public & CRM",
+      "description": "Stage PFE - Junior CRM & Customer Lifecycle Specialist — Orange Maroc — Track 2: CRM & Marketing Direct — Stage PFE (Jan 2027) — Pôle Marketing Grand Public & CRM — Highlight WhatsApp Business 1Confirmed direct messaging and lifecycle campaigns",
+      "notes": "Highlight WhatsApp Business 1Confirmed direct messaging and lifecycle campaigns",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-crm-growth",
+      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 88,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-crm-growth",
+          "code": "T4",
+          "name": "CRM, Customer Lifecycle & Retention",
+          "shortName": "CRM & Lifecycle",
+          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 40,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "crm",
+          "lifecycle",
+          "whatsapp",
+          "marketing direct",
+          "CRM",
+          "WhatsApp Business"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for CRM & Lifecycle. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-006",
+      "title": "Stage PFE - Business Analyst & Pricing Après-Vente",
+      "company": "Stellantis Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "stellantis.com/careers",
+      "applyUrl": "https://stellantis.com/careers",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-20",
+      "contact": "Direction Pièces & Services",
+      "description": "Stage PFE - Business Analyst & Pricing Après-Vente — Stellantis Maroc — Track 3: Business Performance & Data — Stage PFE (Jan 2027) — Direction Pièces & Services — Automotive aftersales pricing models match your Mercedes-Benz maintenance pack project perfectly",
+      "notes": "Automotive aftersales pricing models match your Mercedes-Benz maintenance pack project perfectly",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 74,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-pricing-rgm",
+          "code": "T2",
+          "name": "Pricing, RGM & Category Management",
+          "shortName": "Pricing & Category",
+          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "pricing",
+          "pack",
+          "Pricing"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Pricing & Category. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-007",
+      "title": "PFE - Brand Operations & Market Strategy Intern",
+      "company": "Procter & Gamble (P&G Maroc)",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "pgcareers.com",
+      "applyUrl": "https://pgcareers.com",
+      "deadline": "2026-11-30",
+      "appliedDate": "",
+      "followUpDate": "2026-11-17",
+      "contact": "Brand Management Morocco",
+      "description": "PFE - Brand Operations & Market Strategy Intern — Procter & Gamble (P&G Maroc) — Track 1: Marketing Opérationnel — Stage PFE (Jan 2027) — Brand Management Morocco — Showcase creative briefs",
+      "notes": "Showcase creative briefs",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 84,
+        "grade": "Strong Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 40,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "opérations",
+          "operations",
+          "strategy",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Retail & Strategy. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-008",
+      "title": "Stage PFE - Data Analyst Commercial & Performance Magasin",
+      "company": "Carrefour Maroc (LabelVie Group)",
+      "location": "Skhirat / Casablanca",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "labelvie.ma/carrieres",
+      "applyUrl": "https://labelvie.ma/carrieres",
+      "deadline": "2026-12-05",
+      "appliedDate": "",
+      "followUpDate": "2026-11-24",
+      "contact": "Direction Data & Performance Commerciale",
+      "description": "Stage PFE - Data Analyst Commercial & Performance Magasin — Carrefour Maroc (LabelVie Group) — Track 3: Business Performance & Data — Stage PFE (Jan 2027) — Direction Data & Performance Commerciale — Cross-benchmark Marjane experience with modern data modeling",
+      "notes": "Cross-benchmark Marjane experience with modern data modeling",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 74,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "data analyst",
+          "performance commerciale",
+          "Performance Commerciale"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Business & Data. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-009",
+      "title": "Consultant Junior Stagiaire - Business & Data Analytics",
+      "company": "Capgemini Invent Maroc",
+      "location": "Casablanca Nearshore",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "capgemini.com/careers",
+      "applyUrl": "https://capgemini.com/careers",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-26",
+      "contact": "Practices Insights & Data",
+      "description": "Consultant Junior Stagiaire - Business & Data Analytics — Capgemini Invent Maroc — Track 3: Business Performance & Data — Stage PFE (Jan 2027) — Practices Insights & Data — Consulting angle: bridge business strategy with Power BI / Power Pivot data modeling",
+      "notes": "Consulting angle: bridge business strategy with Power BI / Power Pivot data modeling",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 87,
+        "grade": "Strong Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 39,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "power pivot",
+          "power bi",
+          "bi",
+          "analytics",
+          "Power Pivot",
+          "Power BI"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Business & Data. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-010",
+      "title": "Stage PFE - Marketing Opérationnel Réseau & Services",
+      "company": "TotalEnergies Marketing Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "totalenergies.com/careers",
+      "applyUrl": "https://totalenergies.com/careers",
+      "deadline": "2026-12-10",
+      "appliedDate": "",
+      "followUpDate": "2026-11-22",
+      "contact": "Direction Réseau & Marketing",
+      "description": "Stage PFE - Marketing Opérationnel Réseau & Services — TotalEnergies Marketing Maroc — Track 1: Marketing Opérationnel — Stage PFE (Jan 2027) — Direction Réseau & Marketing — Service station retail + lubricants/maintenance service alignment",
+      "notes": "Service station retail + lubricants/maintenance service alignment",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 74,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "retail",
+          "réseau",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Retail & Strategy. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-011",
+      "title": "Sales / CRM | Stage PFE",
+      "company": "Inetum Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (Immediate / Jan 2027)",
+      "source": "inetum.com",
+      "applyUrl": "https://www.inetum.com/fr/fr/careers/e4feba73-9d0b-440e-8bf5-f1391c4d74fc.html",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-26",
+      "contact": "Sales & CRM Operations",
+      "description": "Sales / CRM | Stage PFE — Inetum Maroc — Track 2: CRM & Marketing Direct — Stage PFE (Immediate / Jan 2027) — Sales & CRM Operations — LIVE 2026-11-16: CRM sales monitoring; KPI analysis; reporting automation; FR+EN required",
+      "notes": "LIVE 2026-11-16: CRM sales monitoring; KPI analysis; reporting automation; FR+EN required",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-crm-growth",
+      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 74,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-crm-growth",
+          "code": "T4",
+          "name": "CRM, Customer Lifecycle & Retention",
+          "shortName": "CRM & Lifecycle",
+          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "crm",
+          "marketing direct",
+          "CRM"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for CRM & Lifecycle. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-012",
+      "title": "Stagiaire PFE Marketing et Digital (Campagne PFE 2027)",
+      "company": "Orange Maroc (Orange Digital Centers)",
+      "location": "Casablanca / Rabat / Agadir",
+      "contractType": "Stage PFE 5 Mois (Feb 2027)",
+      "source": "joblia.ma",
+      "applyUrl": "https://joblia.ma/offres-emploi/orange-maroc-recrute-ses-stagiaires-pfe-2027/",
+      "deadline": "2027-01-10",
+      "appliedDate": "",
+      "followUpDate": "2026-11-26",
+      "contact": "Orange Digital Centers",
+      "description": "Stagiaire PFE Marketing et Digital (Campagne PFE 2027) — Orange Maroc (Orange Digital Centers) — Track 1: Marketing Opérationnel — Stage PFE 5 Mois (Feb 2027) — Orange Digital Centers — LIVE 2026-11-16: Paid 5-month PFE starting 2027-02-01; Google Form application via ODC",
+      "notes": "LIVE 2026-11-16: Paid 5-month PFE starting 2027-02-01; Google Form application via ODC",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 74,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-marketing-brand",
+          "code": "T3",
+          "name": "Marketing Opérationnel & Brand Activation",
+          "shortName": "Marketing & Brand",
+          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "marketing opérationnel",
+          "campagne",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Marketing & Brand. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-013",
+      "title": "Stagiaire PFE - Manager de rayon (H/F) - 5 Postes",
+      "company": "Groupe Label'Vie (Carrefour Maroc)",
+      "location": "Tout le Maroc (Casablanca / Multi-sites)",
+      "contractType": "Stage PFE (Jan 2027)",
+      "source": "rekrute.com",
+      "applyUrl": "https://www.rekrute.com/groupe-labelvie---carrefour-emploi-recrutement-4719.html",
+      "deadline": "2027-01-16",
+      "appliedDate": "",
+      "followUpDate": "2026-11-26",
+      "contact": "Direction Magasins / Distribution",
+      "description": "Stagiaire PFE - Manager de rayon (H/F) - 5 Postes — Groupe Label'Vie (Carrefour Maroc) — Track 5: Retail Operations & Performance — Stage PFE (Jan 2027) — Direction Magasins / Distribution — LIVE 2026-11-16: Published today 2026-11-16; CA & margin management; commercial policy; ex-Marjane direct fit",
+      "notes": "LIVE 2026-11-16: Published today 2026-11-16; CA & margin management; commercial policy; ex-Marjane direct fit",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-retail-consulting",
+      "cvUsed": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 76,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 32,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "retail",
+          "magasin",
+          "opérations",
+          "operations",
+          "Retail Operations"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Retail & Strategy. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-014",
+      "title": "Marketing Winter Internship Summit",
+      "company": "Procter & Gamble (P&G Maroc)",
+      "location": "Casablanca",
+      "contractType": "Stage Winter Summit (3-6 Mois)",
+      "source": "jobzyn.com",
+      "applyUrl": "https://www.jobzyn.com/fr/companies/procter-&-gamble/jobs/marketing-winter-internship-summit-casablanca",
+      "deadline": "2026-11-30",
+      "appliedDate": "",
+      "followUpDate": "2026-11-26",
+      "contact": "Brand Management Morocco",
+      "description": "Marketing Winter Internship Summit — Procter & Gamble (P&G Maroc) — Track 1: Marketing Opérationnel — Stage Winter Summit (3-6 Mois) — Brand Management Morocco — LIVE on Jobzyn (posted 28d ago): FY2027 grads; Brand/Digital/CRM/Market Analysis; English required; verify Workday status",
+      "notes": "LIVE on Jobzyn (posted 28d ago): FY2027 grads; Brand/Digital/CRM/Market Analysis; English required; verify Workday status",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 71,
+        "grade": "Good Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-marketing-brand",
+          "code": "T3",
+          "name": "Marketing Opérationnel & Brand Activation",
+          "shortName": "Marketing & Brand",
+          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 23,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "marketing opérationnel",
+          "brand",
+          "Marketing Opérationnel",
+          "CRM"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Marketing & Brand. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-015",
+      "title": "Assistant.e Merchandising & Business Analyst International - Stage Janvier 2027",
+      "company": "Etam Groupe (Siège France)",
+      "location": "Clichy (Paris / Hybride)",
+      "contractType": "Stage 6 Mois (Jan 2027)",
+      "source": "career.etam.com",
+      "applyUrl": "https://career.etam.com/jobs/8642149-assistant-e-merchandising-business-analyst-international-stage-janvier-2027",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-26",
+      "contact": "Direction Merchandising International",
+      "description": "Assistant.e Merchandising & Business Analyst International - Stage Janvier 2027 — Etam Groupe (Siège France) — Track 3: Business Performance & Data — Stage 6 Mois (Jan 2027) — Direction Merchandising International — LIVE 2026-11-16: Multi-country sales KPIs; pricing & competitor watch; Excel + AI; requires France convention/work rights",
+      "notes": "LIVE 2026-11-16: Multi-country sales KPIs; pricing & competitor watch; Excel + AI; requires France convention/work rights",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 75,
+        "grade": "Good Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 18,
+          "locationFit": 12,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "excel",
+          "business analyst",
+          "Pricing",
+          "Merchandising"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Business & Data. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-016",
+      "title": "Commercial Graduate Program (September 2027)",
+      "company": "Fitch Solutions",
+      "location": "London (UK / Hybrid)",
+      "contractType": "Graduate Program (Sept 2027)",
+      "source": "careers.fitch.group",
+      "applyUrl": "https://careers.fitch.group/job/London-Commercial-Graduate-Program%2C-Fitch-Solutions%2C-London-September-2027/1456503533/",
+      "deadline": "2027-01-24",
+      "appliedDate": "",
+      "followUpDate": "2026-11-26",
+      "contact": "Early Talent UK",
+      "description": "Commercial Graduate Program (September 2027) — Fitch Solutions — Track 2: CRM & Marketing Direct — Graduate Program (Sept 2027) — Early Talent UK — LIVE 2026-11-16: Posted 2026-11-11; Aug 2026-Sept 2027 grads; Customer Success/Sales/Marketing; check UK sponsorship",
+      "notes": "LIVE 2026-11-16: Posted 2026-11-11; Aug 2026-Sept 2027 grads; Customer Success/Sales/Marketing; check UK sponsorship",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-crm-growth",
+      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 65,
+        "grade": "Good Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-crm-growth",
+          "code": "T4",
+          "name": "CRM, Customer Lifecycle & Retention",
+          "shortName": "CRM & Lifecycle",
+          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 23,
+          "profileSkills": 14,
+          "locationFit": 13,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "crm",
+          "marketing direct",
+          "CRM"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for CRM & Lifecycle. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-017",
+      "title": "Stage PFE 2027 - Campagnes Commerciales Ciblees TPE (Ref 2026-1681) & Prospection (Ref 2026-1682)",
+      "company": "Groupe BCP (Banque Centrale Populaire)",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois)",
+      "source": "bcp-cand.talent-soft.com",
+      "applyUrl": "https://bcp-cand.talent-soft.com/offre-de-emploi/liste-toutes-offres.aspx?changefacet=1&facet_JobCountry=128&facet_JobGeographicalArea=-23",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Direction Commerciale & Marketing TPE",
+      "description": "Stage PFE 2027 - Campagnes Commerciales Ciblees TPE (Ref 2026-1681) & Prospection (Ref 2026-1682) — Groupe BCP (Banque Centrale Populaire) — Track 1: Marketing Operationnel — Stage PFE (6 Mois) — Direction Commerciale & Marketing TPE — LIVE 2026-11-18: Published 2026-11-04; also Ref 2026-1687 KPIs financiers (CV_02)",
+      "notes": "LIVE 2026-11-18: Published 2026-11-04; also Ref 2026-1687 KPIs financiers (CV_02)",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 74,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-marketing-brand",
+          "code": "T3",
+          "name": "Marketing Opérationnel & Brand Activation",
+          "shortName": "Marketing & Brand",
+          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "marketing opérationnel",
+          "campagne",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Marketing & Brand. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-018",
+      "title": "Stage - Finance Business Partner (4 Postes PFE 6 Mois)",
+      "company": "Groupe Label'Vie (Carrefour Maroc)",
+      "location": "Skhirat",
+      "contractType": "Stage PFE (6 Mois)",
+      "source": "rekrute.com",
+      "applyUrl": "https://www.rekrute.com/groupe-labelvie---carrefour-emploi-recrutement-4719.html",
+      "deadline": "2027-01-09",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Direction Controle de Gestion",
+      "description": "Stage - Finance Business Partner (4 Postes PFE 6 Mois) — Groupe Label'Vie (Carrefour Maroc) — Track 4: Pricing & Category Management — Stage PFE (6 Mois) — Direction Controle de Gestion — LIVE 2026-11-18: Published 2026-11-09 to 2027-01-09; budgets forecasts variance analysis; Excel/BI",
+      "notes": "LIVE 2026-11-18: Published 2026-11-09 to 2027-01-09; budgets forecasts variance analysis; Excel/BI",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-pricing-rgm",
+      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 69,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 28,
+          "profileSkills": 18,
+          "locationFit": 8,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "excel",
+          "bi",
+          "contrôle de gestion",
+          "Pricing",
+          "Category Management"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Business & Data. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-019",
+      "title": "Stagiaires PFE Master - Marketing & Actions Commerciales / Digital / Finance",
+      "company": "EQDOM (Groupe Societe Generale)",
+      "location": "Casablanca",
+      "contractType": "Stage PFE",
+      "source": "joblia.ma",
+      "applyUrl": "https://joblia.ma/offres-emploi/eqdom-recrute-des-stagiaires-pfe-en-master-a-casablanca/",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Direction Marketing / Finance",
+      "description": "Stagiaires PFE Master - Marketing & Actions Commerciales / Digital / Finance — EQDOM (Groupe Societe Generale) — Track 1: Marketing Operationnel — Stage PFE — Direction Marketing / Finance — LIVE 2026-11-18: Published 2026-11-14; Master Marketing & Actions Commerciales or Controle de Gestion",
+      "notes": "LIVE 2026-11-18: Published 2026-11-14; Master Marketing & Actions Commerciales or Controle de Gestion",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 63,
+        "grade": "Stretch",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 19,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "contrôle de gestion",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Partial fit — bridge missing skills (domain tools) in your cover letter."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-020",
+      "title": "Business Solution Intern - Morocco (REF086765W)",
+      "company": "Visa Morocco",
+      "location": "Casablanca",
+      "contractType": "Internship (English)",
+      "source": "visa.wd5.myworkdayjobs.com",
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers/job/Business-Solution-Intern---Morocco_REF086765W",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Visa Early Careers",
+      "description": "Business Solution Intern - Morocco (REF086765W) — Visa Morocco — Track 3: Business Performance & Data — Internship (English) — Visa Early Careers — LIVE 2026-11-18: HTTP 200 verified Workday posting; English CV required",
+      "notes": "LIVE 2026-11-18: HTTP 200 verified Workday posting; English CV required",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_EN_Business_Analyst_Data_Strategy_Consulting_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 54,
+        "grade": "Stretch",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 14,
+          "profileSkills": 10,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [],
+        "missingKeywords": [],
+        "recommendation": "Partial fit — bridge missing skills (domain tools) in your cover letter."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-021",
+      "title": "Associate Consultant Intern Winter 2027 - Morocco",
+      "company": "Mastercard Morocco",
+      "location": "Casablanca",
+      "contractType": "Internship (Winter 2027)",
+      "source": "stagiaires.ma",
+      "applyUrl": "https://www.stagiaires.ma/stage-emploi-maroc/6905-associate-consultant-intern-winter-2027-morocco",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Mastercard Advisors",
+      "description": "Associate Consultant Intern Winter 2027 - Morocco — Mastercard Morocco — Track 3: Business Performance & Data — Internship (Winter 2027) — Mastercard Advisors — LIVE 2026-11-18: Strategic consulting & complex data analysis in Casablanca; English CV",
+      "notes": "LIVE 2026-11-18: Strategic consulting & complex data analysis in Casablanca; English CV",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_EN_Business_Analyst_Data_Strategy_Consulting_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 63,
+        "grade": "Stretch",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 19,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "consulting",
+          "Data Analysis"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Partial fit — bridge missing skills (domain tools) in your cover letter."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-022",
+      "title": "Stagiaire PFE Organisation & Transformation / Finance & Transformation",
+      "company": "Deloitte Extended Services Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (Hybride)",
+      "source": "joblia.ma",
+      "applyUrl": "https://joblia.ma/offres-emploi/deloitte-extended-services-recrute-43-profils-en-finance-conseil-data-ia-et-cybersecurite-a-casablanca/",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Deloitte Consulting Casablanca",
+      "description": "Stagiaire PFE Organisation & Transformation / Finance & Transformation — Deloitte Extended Services Maroc — Track 3: Business Performance & Data — Stage PFE (Hybride) — Deloitte Consulting Casablanca — LIVE 2026-11-18: 5 PFE consulting & finance transformation slots at Deloitte Casa",
+      "notes": "LIVE 2026-11-18: 5 PFE consulting & finance transformation slots at Deloitte Casa",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Consulting_Strategy_PMO_Transformation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 70,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 10,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "consulting",
+          "transformation"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Retail & Strategy. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-023",
+      "title": "HR Intern (PFE Internship) - Talent Acquisition & HR Analytics",
+      "company": "AXA GBS Morocco",
+      "location": "Rabat (Technopolis)",
+      "contractType": "Stage PFE (4-6 Mois)",
+      "source": "rekrute.com",
+      "applyUrl": "https://www.rekrute.com/en/offre-emploi-hr-intern-pfe-internship-recrutement-axa-gbs-morocco-rabat-188516.html",
+      "deadline": "2027-01-16",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Talent Acquisition AXA GBS",
+      "description": "HR Intern (PFE Internship) - Talent Acquisition & HR Analytics — AXA GBS Morocco — Track 3: Business Performance & Data — Stage PFE (4-6 Mois) — Talent Acquisition AXA GBS — Archived per selective filter (HR track; prioritize Marketing/BA/Pricing/Retail)",
+      "notes": "Archived per selective filter (HR track; prioritize Marketing/BA/Pricing/Retail)",
+      "status": "archived",
+      "language": "en",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 69,
+        "grade": "Good Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 25,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "analytics",
+          "Pricing"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Business & Data. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-024",
+      "title": "Stage - Stagiaire RH Recrutement (Sidi Maarouf)",
+      "company": "Groupe Label'Vie (Carrefour Maroc)",
+      "location": "Casablanca (Sidi Maarouf)",
+      "contractType": "Stage (3-6 Mois)",
+      "source": "jobsquare.ma",
+      "applyUrl": "https://www.jobsquare.ma/job/22777/stage-stagiaire-rh-recrutement-h-f-sourcing-et-entretiens-sidi-maarouf-casablanca/",
+      "deadline": "2026-11-25",
+      "appliedDate": "",
+      "followUpDate": "2026-11-22",
+      "contact": "Direction RH LabelVie",
+      "description": "Stage - Stagiaire RH Recrutement (Sidi Maarouf) — Groupe Label'Vie (Carrefour Maroc) — Track 5: Retail Operations & Performance — Stage (3-6 Mois) — Direction RH LabelVie — Archived per selective filter (HR sourcing role; focus on Manager de rayon & Finance BP)",
+      "notes": "Archived per selective filter (HR sourcing role; focus on Manager de rayon & Finance BP)",
+      "status": "archived",
+      "language": "fr",
+      "trackId": "track-retail-consulting",
+      "cvUsed": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 72,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 28,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "retail",
+          "opérations",
+          "operations",
+          "Retail Operations"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Retail & Strategy. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-025",
+      "title": "Stage PFE 2027 - Marque Employeur et Communication Interne (Ref 2026-1678)",
+      "company": "Groupe BCP (Banque Centrale Populaire)",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois)",
+      "source": "bcp-cand.talent-soft.com",
+      "applyUrl": "https://bcp-cand.talent-soft.com/offre-de-emploi/liste-toutes-offres.aspx?changefacet=1&facet_JobCountry=128&facet_JobGeographicalArea=-23",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Communication Interne & RH BCP",
+      "description": "Stage PFE 2027 - Marque Employeur et Communication Interne (Ref 2026-1678) — Groupe BCP (Banque Centrale Populaire) — Track 1: Marketing Operationnel — Stage PFE (6 Mois) — Communication Interne & RH BCP — Archived per selective filter (keep Ref 2026-1681 & 2026-1687 as primary BCP targets)",
+      "notes": "Archived per selective filter (keep Ref 2026-1681 & 2026-1687 as primary BCP targets)",
+      "status": "archived",
+      "language": "fr",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 84,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-marketing-brand",
+          "code": "T3",
+          "name": "Marketing Opérationnel & Brand Activation",
+          "shortName": "Marketing & Brand",
+          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 40,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "marketing opérationnel",
+          "marque",
+          "communication",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Marketing & Brand. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-026",
+      "title": "Stagiaire Telesales (Stage Remunere Pre-embauche)",
+      "company": "Speedaf Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage (Remunere)",
+      "source": "joblia.ma",
+      "applyUrl": "https://joblia.ma/offres-emploi/speedaf-maroc-recrute-6-profils-a-casablanca-et-au-sud/",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "amal.barbach@speedaf.com",
+      "description": "Stagiaire Telesales (Stage Remunere Pre-embauche) — Speedaf Maroc — Track 2: CRM & Marketing Direct — Stage (Remunere) — amal.barbach@speedaf.com — Archived per selective filter (Telesales excluded)",
+      "notes": "Archived per selective filter (Telesales excluded)",
+      "status": "archived",
+      "language": "fr",
+      "trackId": "track-crm-growth",
+      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 67,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-crm-growth",
+          "code": "T4",
+          "name": "CRM, Customer Lifecycle & Retention",
+          "shortName": "CRM & Lifecycle",
+          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 23,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "crm",
+          "marketing direct",
+          "CRM"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for CRM & Lifecycle. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-027",
+      "title": "Business Development & Marketing Intern - PFE",
+      "company": "Stellantis Middle East & Africa",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois Paid)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/business-development-marketing-intern-pfe-at-stellantis-middle-east-africa-4482574526",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Talent Acquisition Stellantis MEA",
+      "description": "Business Development & Marketing Intern - PFE — Stellantis Middle East & Africa — Track 3: Business Performance & Data — Stage PFE (6 Mois Paid) — Talent Acquisition Stellantis MEA — LIVE LinkedIn 2026-11-18: Pricing analysis margins Excel Power BI EN+FR; Mercedes/BYD direct fit",
+      "notes": "LIVE LinkedIn 2026-11-18: Pricing analysis margins Excel Power BI EN+FR; Mercedes/BYD direct fit",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 76,
+        "grade": "Good Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 28,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "power bi",
+          "excel",
+          "bi",
+          "Power BI",
+          "Pricing"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Business & Data. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-028",
+      "title": "MARKETING INTERN - PFE",
+      "company": "JTI (Japan Tobacco International)",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois Paid)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/marketing-intern-pfe-at-jti-4491429486",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Talent Advisor JTI Morocco",
+      "description": "MARKETING INTERN - PFE — JTI (Japan Tobacco International) — Track 1: Marketing Operationnel — Stage PFE (6 Mois Paid) — Talent Advisor JTI Morocco — LIVE LinkedIn (posted Nov 17): Product launches creative agencies budgeting reporting EN+FR+AR",
+      "notes": "LIVE LinkedIn (posted Nov 17): Product launches creative agencies budgeting reporting EN+FR+AR",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 63,
+        "grade": "Stretch",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 19,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "reporting",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Partial fit — bridge missing skills (domain tools) in your cover letter."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-029",
+      "title": "DIGITAL MARKETING INTERN - PFE",
+      "company": "JTI (Japan Tobacco International)",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois Paid)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/digital-marketing-intern-pfe-at-jti-4491194107",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Cluster Digital Marketing Manager",
+      "description": "DIGITAL MARKETING INTERN - PFE — JTI (Japan Tobacco International) — Track 1: Marketing Operationnel — Stage PFE (6 Mois Paid) — Cluster Digital Marketing Manager — LIVE LinkedIn (posted Nov 17): Content briefs digital agencies campaign KPIs EN+FR",
+      "notes": "LIVE LinkedIn (posted Nov 17): Content briefs digital agencies campaign KPIs EN+FR",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 78,
+        "grade": "Good Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-marketing-brand",
+          "code": "T3",
+          "name": "Marketing Opérationnel & Brand Activation",
+          "shortName": "Marketing & Brand",
+          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 34,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "marketing opérationnel",
+          "brief",
+          "digital marketing",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Marketing & Brand. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-030",
+      "title": "Analyse et optimisation de la performance commerciale",
+      "company": "Inetum Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/analyse-et-optimisation-de-la-performance-commerciale-at-inetum-4492065024",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Direction Commerciale Inetum",
+      "description": "Analyse et optimisation de la performance commerciale — Inetum Maroc — Track 3: Business Performance & Data — Stage PFE — Direction Commerciale Inetum — LIVE LinkedIn (posted TODAY Nov 18 <25 applicants): Master Commerce & Marketing commercial performance levers",
+      "notes": "LIVE LinkedIn (posted TODAY Nov 18 <25 applicants): Master Commerce & Marketing commercial performance levers",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 69,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 25,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "performance commerciale",
+          "Performance Commerciale"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Business & Data. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-031",
+      "title": "Stage PFE Marketing (Brand Management & Trade Marketing)",
+      "company": "L'Oreal Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/stage-pfe-marketing-brand-management-trade-marketing-at-l-or%C3%A9al-4483232382",
+      "deadline": "2026-12-10",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "L'Oreal Talent Acquisition",
+      "description": "Stage PFE Marketing (Brand Management & Trade Marketing) — L'Oreal Maroc — Track 4: Pricing & Category Management — Stage PFE (6 Mois) — L'Oreal Talent Acquisition — LIVE LinkedIn: 6-month non-negotiable convention starting Jan 2027; English fluent data-driven",
+      "notes": "LIVE LinkedIn: 6-month non-negotiable convention starting Jan 2027; English fluent data-driven",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-pricing-rgm",
+      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 86,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-pricing-rgm",
+          "code": "T2",
+          "name": "Pricing, RGM & Category Management",
+          "shortName": "Pricing & Category",
+          "cvFile": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 34,
+          "profileSkills": 22,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "pricing",
+          "category management",
+          "trade marketing",
+          "Pricing",
+          "Category Management",
+          "Trade Marketing"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Pricing & Category. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-032",
+      "title": "Stage PFE Digital (Digital Marketing & E-Commerce)",
+      "company": "L'Oreal Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/stage-pfe-digital-digital-marketing-e-commerce-at-l-or%C3%A9al-4483215952",
+      "deadline": "2026-12-10",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "L'Oreal Talent Acquisition",
+      "description": "Stage PFE Digital (Digital Marketing & E-Commerce) — L'Oreal Maroc — Track 1: Marketing Operationnel — Stage PFE (6 Mois) — L'Oreal Talent Acquisition — LIVE LinkedIn: 6-month non-negotiable convention starting Jan 2027; English fluent",
+      "notes": "LIVE LinkedIn: 6-month non-negotiable convention starting Jan 2027; English fluent",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_EN_Marketing_Brand_CRM_Growth_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 74,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-marketing-brand",
+          "code": "T3",
+          "name": "Marketing Opérationnel & Brand Activation",
+          "shortName": "Marketing & Brand",
+          "cvFile": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 30,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "marketing opérationnel",
+          "digital marketing",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Marketing & Brand. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-033",
+      "title": "Stagiaire Conseil en Strategie & Operations F/H",
+      "company": "Deloitte Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/stagiaire-conseil-en-strat%C3%A9gie-op%C3%A9rations-f-h-at-deloitte-4462998200",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Consulting Strategy & Operations",
+      "description": "Stagiaire Conseil en Strategie & Operations F/H — Deloitte Maroc — Track 3: Business Performance & Data — Stage PFE (6 Mois) — Consulting Strategy & Operations — LIVE LinkedIn (posted Nov 11): Market studies commercial due diligence customer segmentation Excel/PPT EN+FR",
+      "notes": "LIVE LinkedIn (posted Nov 11): Market studies commercial due diligence customer segmentation Excel/PPT EN+FR",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Consulting_Strategy_PMO_Transformation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 80,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 40,
+          "profileSkills": 10,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "opérations",
+          "operations",
+          "consulting",
+          "conseil",
+          "stratégie",
+          "strategy"
+        ],
+        "missingKeywords": [],
+        "recommendation": "High-priority target for Retail & Strategy. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-034",
+      "title": "Business Marketing Analyst",
+      "company": "Digital Virgo",
+      "location": "Casablanca",
+      "contractType": "Stage / Junior Analyst",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/business-marketing-analyst-at-digital-virgo-4488862129",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "recrutement@digitalvirgo.com",
+      "description": "Business Marketing Analyst — Digital Virgo — Track 3: Business Performance & Data — Stage / Junior Analyst — recrutement@digitalvirgo.com — LIVE LinkedIn (<25 applicants): Direct email recrutement@digitalvirgo.com; performance analysis & digital project ops",
+      "notes": "LIVE LinkedIn (<25 applicants): Direct email recrutement@digitalvirgo.com; performance analysis & digital project ops",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 54,
+        "grade": "Stretch",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 14,
+          "profileSkills": 10,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [],
+        "missingKeywords": [],
+        "recommendation": "Partial fit — bridge missing skills (domain tools) in your cover letter."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-035",
+      "title": "Stage de fin d'etudes (PFE) - Performance Numerique",
+      "company": "Cossette Media",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois Jan 2027)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/stage-de-fin-d%E2%80%99%C3%A9tudes-pfe-%E2%80%93-performance-num%C3%A9rique-esca-talent-day-at-cossette-media-4487903659",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Cossette Media Casablanca",
+      "description": "Stage de fin d'etudes (PFE) - Performance Numerique — Cossette Media — Track 1: Marketing Operationnel — Stage PFE (6 Mois Jan 2027) — Cossette Media Casablanca — LIVE LinkedIn (posted Nov 9): 6 mos starting Jan 2027; SEM Social Programmatic KPIs; Excel/PPT FR+EN",
+      "notes": "LIVE LinkedIn (posted Nov 9): 6 mos starting Jan 2027; SEM Social Programmatic KPIs; Excel/PPT FR+EN",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-marketing-brand",
+      "cvUsed": "CV_Marketing_Operationnel_Brand_Activation_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 63,
+        "grade": "Stretch",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 19,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "excel",
+          "Marketing Opérationnel"
+        ],
+        "missingKeywords": [
+          "SEM"
+        ],
+        "recommendation": "Partial fit — bridge missing skills (SEM) in your cover letter."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-036",
+      "title": "stagiaire Marketing",
+      "company": "Coface Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage Marketing",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/stagiaire-marketing-at-coface-4482140280",
+      "deadline": "2026-12-10",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Marketing Coface Morocco",
+      "description": "stagiaire Marketing — Coface Maroc — Track 2: CRM & Marketing Direct — Stage Marketing — Marketing Coface Morocco — LIVE LinkedIn (<25 applicants): Lead generation emailing social web performance event logistics FR+EN",
+      "notes": "LIVE LinkedIn (<25 applicants): Lead generation emailing social web performance event logistics FR+EN",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-crm-growth",
+      "cvUsed": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 76,
+        "grade": "Good Fit",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-crm-growth",
+          "code": "T4",
+          "name": "CRM, Customer Lifecycle & Retention",
+          "shortName": "CRM & Lifecycle",
+          "cvFile": "CV_CRM_Marketing_Relationnel_CX_Retention_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 32,
+          "profileSkills": 14,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "crm",
+          "emailing",
+          "marketing direct",
+          "lead",
+          "CRM"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for CRM & Lifecycle. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-037",
+      "title": "Visiting Associate Internship Morocco",
+      "company": "Boston Consulting Group (BCG)",
+      "location": "Casablanca",
+      "contractType": "Internship Consulting",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/visiting-associate-internship-morocco-at-boston-consulting-group-bcg-4437397350",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "BCG Casablanca Recruiting",
+      "description": "Visiting Associate Internship Morocco — Boston Consulting Group (BCG) — Track 3: Business Performance & Data — Internship Consulting — BCG Casablanca Recruiting — LIVE LinkedIn (posted Nov 14): Competitive & portfolio analysis; Master's + internship + fluent FR/EN",
+      "notes": "LIVE LinkedIn (posted Nov 14): Competitive & portfolio analysis; Master's + internship + fluent FR/EN",
+      "status": "shortlisted",
+      "language": "en",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 59,
+        "grade": "Stretch",
+        "language": "en",
+        "bestTrack": {
+          "id": "track-retail-consulting",
+          "code": "T5",
+          "name": "Retail Operations, Consulting & Strategy",
+          "shortName": "Retail & Strategy",
+          "cvFile": "CV_Retail_Operations_Supply_Chain_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 19,
+          "profileSkills": 10,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "consulting"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Partial fit — bridge missing skills (domain tools) in your cover letter."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-038",
+      "title": "Stage PFE controle de gestion",
+      "company": "Deloitte Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE (6 Mois)",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/stage-pfe-contr%C3%B4le-de-gestion-at-deloitte-4486054767",
+      "deadline": "2026-12-15",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "Deloitte Finance Casablanca",
+      "description": "Stage PFE controle de gestion — Deloitte Maroc — Track 4: Pricing & Category Management — Stage PFE (6 Mois) — Deloitte Finance Casablanca — LIVE LinkedIn (posted Nov 3): Management control & financial performance KPIs",
+      "notes": "LIVE LinkedIn (posted Nov 3): Management control & financial performance KPIs",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-pricing-rgm",
+      "cvUsed": "CV_Controle_de_Gestion_Commercial_Pricing_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 73,
+        "grade": "Good Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 25,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "contrôle de gestion",
+          "Pricing",
+          "Category Management"
+        ],
+        "missingKeywords": [],
+        "recommendation": "Solid match for Business & Data. Highlight quantified Mercedes-Benz & Marjane outcomes."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    },
+    {
+      "id": "APP-039",
+      "title": "Developpement tableau de bord strategique Power BI (Performance BU)",
+      "company": "Inetum Maroc",
+      "location": "Casablanca",
+      "contractType": "Stage PFE",
+      "source": "ma.linkedin.com",
+      "applyUrl": "https://ma.linkedin.com/jobs/view/d%C3%A9veloppement-d%E2%80%99un-tableau-de-bord-strat%C3%A9gique-power-bi-pour-l%E2%80%99analyse-de-la-performance-op%C3%A9rationnelle-des-bu-at-inetum-4484257622",
+      "deadline": "2026-12-20",
+      "appliedDate": "",
+      "followUpDate": "2026-11-28",
+      "contact": "BI & Operations Inetum",
+      "description": "Developpement tableau de bord strategique Power BI (Performance BU) — Inetum Maroc — Track 3: Business Performance & Data — Stage PFE — BI & Operations Inetum — LIVE LinkedIn (posted TODAY Nov 18): Strategic Power BI BU performance dashboarding",
+      "notes": "LIVE LinkedIn (posted TODAY Nov 18): Strategic Power BI BU performance dashboarding",
+      "status": "shortlisted",
+      "language": "fr",
+      "trackId": "track-bi-performance",
+      "cvUsed": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf",
+      "match": {
+        "score": 88,
+        "grade": "Strong Fit",
+        "language": "fr",
+        "bestTrack": {
+          "id": "track-bi-performance",
+          "code": "T1",
+          "name": "Business Analysis & Commercial Performance",
+          "shortName": "Business & Data",
+          "cvFile": "CV_Business_Analyst_Data_BI_Performance_Latrache_Hamidoullah.pdf"
+        },
+        "breakdown": {
+          "trackFit": 40,
+          "profileSkills": 18,
+          "locationFit": 15,
+          "stageFit": 15
+        },
+        "matchedKeywords": [
+          "power bi",
+          "dashboard",
+          "bi",
+          "tableau de bord",
+          "Power BI",
+          "Dashboarding"
+        ],
+        "missingKeywords": [
+          "Tableau"
+        ],
+        "recommendation": "High-priority target for Business & Data. Apply with tailored kit and follow up directly."
+      },
+      "createdAt": "2026-12-10T10:58:10.276Z",
+      "updatedAt": "2026-12-10T10:58:10.276Z"
+    }
+  ]
+}

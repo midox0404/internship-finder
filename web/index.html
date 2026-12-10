@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Finder — Career & PFE Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">IF</div>
+        <div>
+          <div class="brand-name">Internship Finder</div>
+          <div class="brand-sub" id="sidebarSeason">Stage PFE 2027</div>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item is-active" data-view="pipeline">
+          <span>Pipeline</span>
+          <span class="nav-count" id="navCountPipeline">0</span>
+        </button>
+        <button class="nav-item" data-view="discover">
+          <span>Discover &amp; Import</span>
+        </button>
+        <button class="nav-item" data-view="resources">
+          <span>Resources Studio</span>
+          <span class="nav-count" id="navCountCvs">0 CVs</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="candidate-chip">
+          <div class="candidate-name" id="sidebarName">Hamidoullah LATRACHE</div>
+          <div class="candidate-meta" id="sidebarRenewed">Profile baseline</div>
+        </div>
+        <div class="export-actions">
+          <button class="btn btn-secondary btn-sm btn-block" id="btnExportDownloads">Save CSV to Downloads</button>
+          <button class="btn btn-ghost btn-sm btn-block" id="btnDownloadCsv">Download CSV</button>
+          <button class="btn btn-ghost btn-sm btn-block" id="btnExportBackup">Export JSON Backup</button>
+          <label class="btn btn-ghost btn-sm btn-block file-trigger" style="cursor:pointer;">
+            Import JSON Backup
+            <input type="file" id="importBackupInput" accept=".json" hidden />
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-title-group">
+          <h1 class="page-title" id="pageTitle">Pipeline</h1>
+          <p class="page-subtitle" id="pageSubtitle">Track active internships, match scores, deadlines, and tailored application kits.</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-secondary" id="btnRescoreAll" title="Re-calculate match scores using current profile and tracks">Re-score all</button>
+          <button class="btn btn-primary" id="btnQuickAdd">Add internship</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <!-- VIEW 1: PIPELINE -->
+        <section id="view-pipeline" class="view is-active">
+          <div class="telemetry-bar" id="telemetryBar">
+            <div class="telemetry-item"><span class="t-label">Tracked</span><strong class="t-val" id="statTotal">0</strong></div>
+            <div class="telemetry-item"><span class="t-label">Shortlisted</span><strong class="t-val" id="statShortlisted">0</strong></div>
+            <div class="telemetry-item"><span class="t-label">Applied</span><strong class="t-val" id="statApplied">0</strong></div>
+            <div class="telemetry-item"><span class="t-label">Interviews</span><strong class="t-val" id="statInterview">0</strong></div>
+            <div class="telemetry-item"><span class="t-label">Avg Match</span><strong class="t-val" id="statAvgScore">—</strong></div>
+            <div class="telemetry-item"><span class="t-label">Due in 7d</span><strong class="t-val" id="statUrgent">0</strong></div>
+          </div>
+
+          <div class="toolbar">
+            <div class="toolbar-filters">
+              <input type="search" id="filterSearch" class="input search-input" placeholder="Search company, role, location, or keyword..." />
+              <select id="filterStatus" class="input select-input" aria-label="Filter by status">
+                <option value="all">All statuses</option>
+                <option value="new">New</option>
+                <option value="shortlisted">Shortlisted</option>
+                <option value="applied">Applied</option>
+                <option value="interview">Interview</option>
+                <option value="offer">Offer</option>
+                <option value="archived">Archived</option>
+              </select>
+              <select id="filterTrack" class="input select-input" aria-label="Filter by track">
+                <option value="all">All tracks</option>
+              </select>
+              <select id="filterSort" class="input select-input" aria-label="Sort by">
+                <option value="score">Sort: Highest match</option>
+                <option value="deadline">Sort: Nearest deadline</option>
+                <option value="newest">Sort: Recently added</option>
+              </select>
+            </div>
+            <div class="segmented" role="tablist" aria-label="Layout mode">
+              <button class="seg-btn is-active" id="modeTable" data-mode="table">Table</button>
+              <button class="seg-btn" id="modeBoard" data-mode="board">Board</button>
+            </div>
+          </div>
+
+          <div id="pipelineEmpty" class="empty-sheet hidden">
+            <h2>Your pipeline is starting clean from zero</h2>
+            <p>Add your first internship by pasting any LinkedIn or career-portal listing, run a live open-feed scan, or renew your profile and CVs first in the Resources Studio.</p>
+            <div class="empty-actions">
+              <button class="btn btn-primary" data-jump="discover">Import or discover internships</button>
+              <button class="btn btn-secondary" data-jump="resources">Open Resources Studio</button>
+            </div>
+          </div>
+
+          <div id="pipelineTableWrap" class="sheet table-wrap hidden">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th>Role &amp; Company</th>
+                  <th>Track</th>
+                  <th>Location</th>
+                  <th>Match</th>
+                  <th>Deadline</th>
+                  <th>Status</th>
+                  <th class="col-actions">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="pipelineTableBody"></tbody>
+            </table>
+          </div>
+
+          <div id="pipelineBoardWrap" class="board-grid hidden"></div>
+        </section>
+
+        <!-- VIEW 2: DISCOVER & IMPORT -->
+        <section id="view-discover" class="view">
+          <div class="discover-layout">
+            <!-- Left: Smart Import -->
+            <div class="sheet panel">
+              <div class="panel-head">
+                <div>
+                  <h2>Smart Paste &amp; URL Import</h2>
+                  <p class="muted">Paste any LinkedIn, ReKrute, Workday, or company posting to auto-extract details, score against your profile, and save.</p>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field field-full">
+                  <label for="impUrl">Official Apply URL (optional)</label>
+                  <input id="impUrl" class="input" type="url" placeholder="https://www.linkedin.com/jobs/view/... or company career portal URL" />
+                </div>
+                <div class="field">
+                  <label for="impTitle">Role title (auto-detected if blank)</label>
+                  <input id="impTitle" class="input" type="text" placeholder="e.g. Stage PFE Business Analyst Commercial" />
+                </div>
+                <div class="field">
+                  <label for="impCompany">Company (auto-detected if blank)</label>
+                  <input id="impCompany" class="input" type="text" placeholder="e.g. Renault Group Maroc" />
+                </div>
+                <div class="field">
+                  <label for="impLocation">Location</label>
+                  <input id="impLocation" class="input" type="text" placeholder="e.g. Casablanca, Maroc" />
+                </div>
+                <div class="field">
+                  <label for="impDeadline">Deadline</label>
+                  <input id="impDeadline" class="input" type="date" />
+                </div>
+                <div class="field field-full">
+                  <label for="impRawText">Job description text</label>
+                  <textarea id="impRawText" class="input textarea" rows="7" placeholder="Paste the full job posting here (French or English)..."></textarea>
+                </div>
+              </div>
+
+              <div class="panel-actions">
+                <button class="btn btn-secondary" id="btnPreviewImport">Analyze &amp; Score</button>
+                <button class="btn btn-primary" id="btnSaveImport">Score &amp; Save to Pipeline</button>
+              </div>
+
+              <div id="importPreview" class="preview-box hidden"></div>
+            </div>
+
+            <!-- Right: Targeted Portals & Live Feeds -->
+            <div class="discover-right">
+              <div class="sheet panel">
+                <div class="panel-head">
+                  <div>
+                    <h2>Live Open Feeds &amp; Portal Launcher</h2>
+                    <p class="muted">Query public remote/international feeds live, or launch pre-filtered searches on Moroccan &amp; corporate portals.</p>
+                  </div>
+                </div>
+                <div class="search-row">
+                  <input id="discoverQuery" class="input" type="text" value="marketing business analyst data" placeholder="Keywords (e.g. business analyst, pricing, marketing, CRM)..." />
+                  <button class="btn btn-primary" id="btnRunDiscover">Scan live feeds</button>
+                </div>
+                <div id="feedStatusRow" class="feed-status-row"></div>
+                <div id="liveResultsWrap" class="live-results"></div>
+              </div>
+
+              <div class="sheet panel">
+                <div class="panel-head">
+                  <div>
+                    <h2>Targeted Career Portals</h2>
+                    <p class="muted">Direct filtered search links updated with your query above. Open a portal, copy an offer, and drop it into Smart Paste.</p>
+                  </div>
+                </div>
+                <div id="portalGrid" class="portal-grid"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: RESOURCES STUDIO -->
+        <section id="view-resources" class="view">
+          <div class="res-tabs" role="tablist">
+            <button class="res-tab is-active" data-rtab="profile">Master Profile</button>
+            <button class="res-tab" data-rtab="tracks">Career Tracks</button>
+            <button class="res-tab" data-rtab="cvs">CV Library</button>
+            <button class="res-tab" data-rtab="templates">Templates (FR / EN)</button>
+            <button class="res-tab" data-rtab="sources">Sources &amp; Portals</button>
+          </div>
+
+          <!-- Profile Subtab -->
+          <div class="sheet panel rtab-panel is-active" id="rtab-profile">
+            <div class="panel-head">
+              <div>
+                <h2>Master Candidate Profile</h2>
+                <p class="muted">Single source of truth powering match scoring and cover letters. Renew anytime.</p>
+              </div>
+              <button class="btn btn-primary" id="btnSaveProfile">Save profile &amp; re-score</button>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="profName">Full name</label>
+                <input id="profName" class="input" type="text" />
+              </div>
+              <div class="field">
+                <label for="profSeason">Target season / contract</label>
+                <input id="profSeason" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="profHeadline">Professional headline</label>
+                <input id="profHeadline" class="input" type="text" />
+              </div>
+              <div class="field">
+                <label for="profLocation">Base location</label>
+                <input id="profLocation" class="input" type="text" />
+              </div>
+              <div class="field">
+                <label for="profMobility">Target cities / mobility (comma-separated)</label>
+                <input id="profMobility" class="input" type="text" />
+              </div>
+              <div class="field">
+                <label for="profPhone">Phone</label>
+                <input id="profPhone" class="input" type="text" />
+              </div>
+              <div class="field">
+                <label for="profEmail">Email</label>
+                <input id="profEmail" class="input" type="email" />
+              </div>
+              <div class="field field-full">
+                <label for="profLinkedin">LinkedIn URL</label>
+                <input id="profLinkedin" class="input" type="url" />
+              </div>
+              <div class="field field-full">
+                <label for="profSummaryFr">Executive summary (French)</label>
+                <textarea id="profSummaryFr" class="input textarea" rows="3"></textarea>
+              </div>
+              <div class="field field-full">
+                <label for="profSummaryEn">Executive summary (English)</label>
+                <textarea id="profSummaryEn" class="input textarea" rows="3"></textarea>
+              </div>
+              <div class="field field-full">
+                <label for="profSkillsData">Data &amp; BI skills (comma-separated)</label>
+                <input id="profSkillsData" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="profSkillsCommercial">Marketing, Commercial &amp; Operations skills (comma-separated)</label>
+                <input id="profSkillsCommercial" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="profSkillsTools">Tools &amp; platforms (comma-separated)</label>
+                <input id="profSkillsTools" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="profExperiencesJson">Verified experiences &amp; education (structured JSON — editable directly)</label>
+                <textarea id="profExperiencesJson" class="input textarea mono-input" rows="12"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tracks Subtab -->
+          <div class="sheet panel rtab-panel" id="rtab-tracks">
+            <div class="panel-head">
+              <div>
+                <h2>Career Tracks &amp; CV Mapping</h2>
+                <p class="muted">Define each track's keywords, default CV file, and verified proof points for cover letters.</p>
+              </div>
+              <div class="btn-row">
+                <button class="btn btn-secondary" id="btnAddTrack">Add track</button>
+                <button class="btn btn-primary" id="btnSaveTracks">Save tracks &amp; re-score</button>
+              </div>
+            </div>
+            <div id="tracksEditorList" class="tracks-list"></div>
+          </div>
+
+          <!-- CVs Subtab -->
+          <div class="sheet panel rtab-panel" id="rtab-cvs">
+            <div class="panel-head">
+              <div>
+                <h2>Renewed CV Library</h2>
+                <p class="muted">Upload your fresh PDF or DOCX resumes here (stored cleanly in <code>resources/cvs/</code>) and assign them to tracks.</p>
+              </div>
+              <label class="btn btn-primary file-trigger">
+                Upload CV (PDF / DOCX)
+                <input type="file" id="cvUploadInput" accept=".pdf,.docx,.doc,.md,.txt" hidden />
+              </label>
+            </div>
+            <div id="cvListWrap" class="cv-list"></div>
+          </div>
+
+          <!-- Templates Subtab -->
+          <div class="sheet panel rtab-panel" id="rtab-templates">
+            <div class="panel-head">
+              <div>
+                <h2>Cover Letter &amp; Outreach Templates</h2>
+                <p class="muted">Available variables: <code>{{company}}</code>, <code>{{role}}</code>, <code>{{location}}</code>, <code>{{trackProof}}</code>, <code>{{topKeywords}}</code>, <code>{{cvName}}</code>, <code>{{fullName}}</code>, <code>{{phone}}</code>, <code>{{email}}</code>, <code>{{linkedin}}</code></p>
+              </div>
+              <button class="btn btn-primary" id="btnSaveTemplates">Save templates</button>
+            </div>
+            <div class="form-grid">
+              <div class="field field-full">
+                <label for="tplClFrSubject">Cover Letter FR — Subject</label>
+                <input id="tplClFrSubject" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="tplClFrBody">Cover Letter FR — Body</label>
+                <textarea id="tplClFrBody" class="input textarea" rows="9"></textarea>
+              </div>
+              <div class="field field-full">
+                <label for="tplClEnSubject">Cover Letter EN — Subject</label>
+                <input id="tplClEnSubject" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="tplClEnBody">Cover Letter EN — Body</label>
+                <textarea id="tplClEnBody" class="input textarea" rows="9"></textarea>
+              </div>
+              <div class="field field-full">
+                <label for="tplEmFrSubject">Outreach Email FR — Subject</label>
+                <input id="tplEmFrSubject" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="tplEmFrBody">Outreach Email FR — Body</label>
+                <textarea id="tplEmFrBody" class="input textarea" rows="6"></textarea>
+              </div>
+              <div class="field field-full">
+                <label for="tplEmEnSubject">Outreach Email EN — Subject</label>
+                <input id="tplEmEnSubject" class="input" type="text" />
+              </div>
+              <div class="field field-full">
+                <label for="tplEmEnBody">Outreach Email EN — Body</label>
+                <textarea id="tplEmEnBody" class="input textarea" rows="6"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sources Subtab -->
+          <div class="sheet panel rtab-panel" id="rtab-sources">
+            <div class="panel-head">
+              <div>
+                <h2>Sources &amp; Target Company Portals</h2>
+                <p class="muted">Configure live open feeds and direct company career URLs (stored in <code>resources/sources.json</code>).</p>
+              </div>
+              <button class="btn btn-primary" id="btnSaveSources">Save sources</button>
+            </div>
+            <div class="field field-full">
+              <label for="sourcesJsonEditor">Sources configuration (JSON)</label>
+              <textarea id="sourcesJsonEditor" class="input textarea mono-input" rows="20"></textarea>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- SLIDE-OVER DETAIL & APPLICATION KIT DRAWER -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="detailDrawer" class="drawer hidden" aria-label="Opportunity workspace">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-company" id="drCompany">Company</div>
+        <h2 class="drawer-title" id="drTitle">Role Title</h2>
+      </div>
+      <button class="icon-btn" id="btnCloseDrawer" aria-label="Close panel">&times;</button>
+    </div>
+
+    <div class="drawer-tabs">
+      <button class="dtab is-active" data-dtab="overview">Overview &amp; Match</button>
+      <button class="dtab" data-dtab="kit">Application Kit</button>
+      <button class="dtab" data-dtab="description">Job Description</button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Overview Tab -->
+      <div class="dtab-panel is-active" id="dtab-overview">
+        <div class="score-sheet">
+          <div class="score-main">
+            <div class="score-num" id="drScore">—</div>
+            <div>
+              <div class="score-grade" id="drGrade">Match score</div>
+              <div class="score-rec" id="drRec"></div>
+            </div>
+          </div>
+          <div class="breakdown-bars" id="drBreakdown"></div>
+        </div>
+
+        <div class="keyword-block">
+          <div class="kw-col">
+            <div class="kw-title">Matched keywords</div>
+            <div class="chip-wrap" id="drMatchedKw"></div>
+          </div>
+          <div class="kw-col">
+            <div class="kw-title">Missing / watch skills</div>
+            <div class="chip-wrap" id="drMissingKw"></div>
+          </div>
+        </div>
+
+        <div class="drawer-cta-bar">
+          <a id="drApplyLink" class="btn btn-primary" href="#" target="_blank" rel="noopener">Open official apply link</a>
+          <button class="btn btn-secondary" id="btnGenerateKitJump">Prepare Application Kit</button>
+        </div>
+
+        <div class="form-grid compact-grid">
+          <div class="field">
+            <label for="drStatus">Pipeline status</label>
+            <select id="drStatus" class="input">
+              <option value="new">New</option>
+              <option value="shortlisted">Shortlisted</option>
+              <option value="applied">Applied</option>
+              <option value="interview">Interview</option>
+              <option value="offer">Offer</option>
+              <option value="archived">Archived</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="drTrack">Assigned track</label>
+            <select id="drTrack" class="input"></select>
+          </div>
+          <div class="field">
+            <label for="drCv">CV version</label>
+            <input id="drCv" class="input" type="text" list="cvDatalist" placeholder="Select or type CV filename" />
+            <datalist id="cvDatalist"></datalist>
+          </div>
+          <div class="field">
+            <label for="drDeadline">Deadline</label>
+            <input id="drDeadline" class="input" type="date" />
+          </div>
+          <div class="field">
+            <label for="drAppliedDate">Applied date</label>
+            <input id="drAppliedDate" class="input" type="date" />
+          </div>
+          <div class="field">
+            <label for="drFollowUp">Follow-up date</label>
+            <input id="drFollowUp" class="input" type="date" />
+          </div>
+          <div class="field field-full">
+            <label for="drUrlInput">Apply URL</label>
+            <input id="drUrlInput" class="input" type="url" />
+          </div>
+          <div class="field field-full">
+            <label for="drContact">Recruiter / department contact</label>
+            <input id="drContact" class="input" type="text" placeholder="Name, email, or LinkedIn profile" />
+          </div>
+          <div class="field field-full">
+            <label for="drNotes">Strategic angle &amp; notes</label>
+            <textarea id="drNotes" class="input textarea" rows="3"></textarea>
+          </div>
+        </div>
+
+        <div class="drawer-footer-actions">
+          <button class="btn btn-danger-ghost" id="btnDeleteApp">Delete</button>
+          <button class="btn btn-primary" id="btnSaveAppChanges">Save changes</button>
+        </div>
+      </div>
+
+      <!-- Application Kit Tab -->
+      <div class="dtab-panel" id="dtab-kit">
+        <div class="kit-controls">
+          <div class="segmented">
+            <button class="seg-btn is-active" id="kitLangFr" data-lang="fr">Français</button>
+            <button class="seg-btn" id="kitLangEn" data-lang="en">English</button>
+          </div>
+          <button class="btn btn-secondary btn-sm" id="btnRegenKit">Regenerate kit</button>
+        </div>
+
+        <div class="kit-section">
+          <div class="kit-head">
+            <h3>Tailored Cover Letter</h3>
+            <div class="btn-row">
+              <button class="btn btn-secondary btn-sm" id="btnCopyCL">Copy letter</button>
+              <button class="btn btn-ghost btn-sm" id="btnDownloadCL">Download .txt</button>
+            </div>
+          </div>
+          <input id="kitClSubject" class="input" type="text" />
+          <textarea id="kitClBody" class="input textarea" rows="12"></textarea>
+        </div>
+
+        <div class="kit-section">
+          <div class="kit-head">
+            <h3>Direct Recruiter Email</h3>
+            <button class="btn btn-secondary btn-sm" id="btnCopyEmail">Copy email</button>
+          </div>
+          <input id="kitEmailSubject" class="input" type="text" />
+          <textarea id="kitEmailBody" class="input textarea" rows="7"></textarea>
+        </div>
+
+        <div class="kit-section">
+          <h3>Pre-Submission Checklist &amp; Interview Angles</h3>
+          <div id="kitChecklist" class="checklist-box"></div>
+        </div>
+      </div>
+
+      <!-- Description Tab -->
+      <div class="dtab-panel" id="dtab-description">
+        <div class="field field-full">
+          <label for="drDescription">Stored job description (edit and save to re-score)</label>
+          <textarea id="drDescription" class="input textarea" rows="18"></textarea>
+        </div>
+        <div class="panel-actions">
+          <button class="btn btn-primary" id="btnSaveDescription">Save &amp; re-score</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

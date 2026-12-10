@@ -1,0 +1,124 @@
+{
+  "liveFeeds": [
+    {
+      "id": "remotive",
+      "name": "Remotive Public API",
+      "type": "remotive",
+      "enabled": true,
+      "categories": ["marketing", "data", "business", "product"],
+      "note": "Open remote jobs/internships API (no key required)"
+    },
+    {
+      "id": "arbeitnow",
+      "name": "Arbeitnow Public Job Board API",
+      "type": "arbeitnow",
+      "enabled": true,
+      "note": "European & international open listings API (no key required)"
+    },
+    {
+      "id": "themuse",
+      "name": "The Muse Public API",
+      "type": "themuse",
+      "enabled": true,
+      "note": "Corporate internships & entry-level roles (Marketing, Data, Business)"
+    }
+  ],
+  "targetedPortals": [
+    {
+      "id": "linkedin-ma-pfe",
+      "name": "LinkedIn Jobs — Stage PFE Maroc",
+      "region": "Morocco",
+      "category": "Job Board",
+      "urlTemplate": "https://www.linkedin.com/jobs/search/?keywords={{query}}&location=Morocco&f_TPR=r2592000",
+      "defaultQuery": "Stage PFE Business Analyst OR Marketing OR Data"
+    },
+    {
+      "id": "rekrute-ma",
+      "name": "ReKrute.com — Stages Maroc",
+      "region": "Morocco",
+      "category": "Job Board",
+      "urlTemplate": "https://www.rekrute.com/offres.html?st=d&keywordNew=1&keyword={{query}}",
+      "defaultQuery": "stage pfe marketing data"
+    },
+    {
+      "id": "emploi-ma",
+      "name": "Emploi.ma — Stages",
+      "region": "Morocco",
+      "category": "Job Board",
+      "urlTemplate": "https://www.emploi.ma/recherche-jobs-maroc/{{query}}",
+      "defaultQuery": "stage-pfe"
+    },
+    {
+      "id": "wttj-fr",
+      "name": "Welcome to the Jungle — Stage Fin d'Études",
+      "region": "France",
+      "category": "Job Board",
+      "urlTemplate": "https://www.welcometothejungle.com/fr/jobs?query={{query}}&refinementList%5Bcontract_type%5D%5B%5D=internship",
+      "defaultQuery": "Business Analyst Marketing Data 2027"
+    },
+    {
+      "id": "renault-careers",
+      "name": "Renault Group Careers (Maroc)",
+      "region": "Morocco",
+      "category": "Automotive",
+      "urlTemplate": "https://www.renaultgroup.com/talents/nos-offres/?search={{query}}",
+      "defaultQuery": "Maroc stage"
+    },
+    {
+      "id": "stellantis-careers",
+      "name": "Stellantis Careers (Morocco)",
+      "region": "Morocco",
+      "category": "Automotive",
+      "urlTemplate": "https://careers.stellantis.com/search-jobs/{{query}}",
+      "defaultQuery": "Morocco intern"
+    },
+    {
+      "id": "loreal-careers",
+      "name": "L'Oréal Careers (Morocco)",
+      "region": "Morocco",
+      "category": "FMCG & Beauty",
+      "urlTemplate": "https://careers.loreal.com/en_US/jobs/SearchJobs/{{query}}",
+      "defaultQuery": "Morocco intern"
+    },
+    {
+      "id": "danone-careers",
+      "name": "Danone / Centrale Danone Careers",
+      "region": "Morocco",
+      "category": "FMCG & Beauty",
+      "urlTemplate": "https://careers.danone.com/en-global/jobs.html?search={{query}}",
+      "defaultQuery": "Morocco"
+    },
+    {
+      "id": "orange-jobs",
+      "name": "Orange Jobs (Maroc)",
+      "region": "Morocco",
+      "category": "Telecom & Tech",
+      "urlTemplate": "https://orange.jobs/jobs/v3/offers?keyword={{query}}",
+      "defaultQuery": "Maroc stage"
+    },
+    {
+      "id": "capgemini-careers",
+      "name": "Capgemini Careers (Morocco)",
+      "region": "Morocco",
+      "category": "Consulting",
+      "urlTemplate": "https://www.capgemini.com/careers/join-capgemini/job-search/?search_term={{query}}&country_code=ma-en",
+      "defaultQuery": "stage PFE"
+    },
+    {
+      "id": "deloitte-ma",
+      "name": "Deloitte Maroc Careers",
+      "region": "Morocco",
+      "category": "Consulting",
+      "urlTemplate": "https://apply.deloitte.com/careers/SearchJobs/{{query}}",
+      "defaultQuery": "Morocco intern"
+    },
+    {
+      "id": "pg-careers",
+      "name": "Procter & Gamble Careers (Morocco)",
+      "region": "Morocco",
+      "category": "FMCG & Beauty",
+      "urlTemplate": "https://www.pgcareers.com/global/en/search-results?keywords={{query}}",
+      "defaultQuery": "Morocco intern"
+    }
+  ]
+}
